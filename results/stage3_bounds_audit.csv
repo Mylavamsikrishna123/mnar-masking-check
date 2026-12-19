@@ -1,0 +1,1201 @@
+data,truth,seed,k,bound,cover,size,cost,within
+Abalone,MCAR,5,30,Hoeffding,1.0,7.0,0.03295342542282618,0.815
+Abalone,MCAR,5,30,empirical Bernstein,1.0,7.0,0.03295342542282618,0.815
+Abalone,MCAR,5,100,Hoeffding,1.0,7.0,0.011484680174306063,0.97
+Abalone,MCAR,5,100,empirical Bernstein,1.0,7.0,0.011484680174306063,0.97
+Abalone,MCAR,5,300,Hoeffding,1.0,6.39,0.0030828967037654855,1.0
+Abalone,MCAR,5,300,empirical Bernstein,1.0,6.0,0.0030828967037654855,1.0
+Abalone,MCAR,5,1000,Hoeffding,1.0,6.0,0.0008606251305570467,1.0
+Abalone,MCAR,5,1000,empirical Bernstein,1.0,6.0,0.0008606251305570467,1.0
+Abalone,MCAR,5,3000,Hoeffding,1.0,6.0,7.157447315633502e-05,1.0
+Abalone,MCAR,5,3000,empirical Bernstein,1.0,3.73,7.157447315633502e-05,1.0
+Abalone,MCAR,6,30,Hoeffding,1.0,7.0,0.020823481723843865,0.88
+Abalone,MCAR,6,30,empirical Bernstein,1.0,7.0,0.020823481723843865,0.88
+Abalone,MCAR,6,100,Hoeffding,1.0,7.0,0.006169799739557065,0.975
+Abalone,MCAR,6,100,empirical Bernstein,1.0,7.0,0.006169799739557065,0.975
+Abalone,MCAR,6,300,Hoeffding,1.0,6.15,0.0028978242982883274,1.0
+Abalone,MCAR,6,300,empirical Bernstein,1.0,6.0,0.0028978242982883274,1.0
+Abalone,MCAR,6,1000,Hoeffding,1.0,6.0,0.0017749670963687248,1.0
+Abalone,MCAR,6,1000,empirical Bernstein,1.0,6.0,0.0017749670963687248,1.0
+Abalone,MCAR,6,3000,Hoeffding,1.0,6.0,0.0009573789666913457,1.0
+Abalone,MCAR,6,3000,empirical Bernstein,1.0,3.54,0.0009573789666913457,1.0
+Abalone,MCAR,7,30,Hoeffding,1.0,7.0,0.02690545122810687,0.775
+Abalone,MCAR,7,30,empirical Bernstein,1.0,7.0,0.02690545122810687,0.775
+Abalone,MCAR,7,100,Hoeffding,1.0,7.0,0.00902255284546463,0.93
+Abalone,MCAR,7,100,empirical Bernstein,1.0,7.0,0.00902255284546463,0.93
+Abalone,MCAR,7,300,Hoeffding,1.0,6.25,0.0012137039623021906,1.0
+Abalone,MCAR,7,300,empirical Bernstein,1.0,6.0,0.0012137039623021906,1.0
+Abalone,MCAR,7,1000,Hoeffding,1.0,6.0,0.001238417631501092,1.0
+Abalone,MCAR,7,1000,empirical Bernstein,1.0,6.0,0.001238417631501092,1.0
+Abalone,MCAR,7,3000,Hoeffding,1.0,6.0,0.0006495006686844929,1.0
+Abalone,MCAR,7,3000,empirical Bernstein,1.0,4.32,0.0006495006686844929,1.0
+Abalone,MCAR,8,30,Hoeffding,1.0,7.0,0.032309900972554616,0.805
+Abalone,MCAR,8,30,empirical Bernstein,1.0,7.0,0.032309900972554616,0.805
+Abalone,MCAR,8,100,Hoeffding,1.0,7.0,0.010401758119633668,0.965
+Abalone,MCAR,8,100,empirical Bernstein,1.0,7.0,0.010401758119633668,0.965
+Abalone,MCAR,8,300,Hoeffding,1.0,6.22,0.0030658164375590557,1.0
+Abalone,MCAR,8,300,empirical Bernstein,1.0,6.0,0.0030658164375590557,1.0
+Abalone,MCAR,8,1000,Hoeffding,1.0,6.0,0.0015094263627356663,1.0
+Abalone,MCAR,8,1000,empirical Bernstein,1.0,6.0,0.0015094263627356663,1.0
+Abalone,MCAR,8,3000,Hoeffding,1.0,6.0,0.0006944962550290157,1.0
+Abalone,MCAR,8,3000,empirical Bernstein,1.0,3.8,0.0006944962550290157,1.0
+Abalone,MCAR,9,30,Hoeffding,1.0,7.0,0.0345595060329451,0.675
+Abalone,MCAR,9,30,empirical Bernstein,1.0,7.0,0.0345595060329451,0.675
+Abalone,MCAR,9,100,Hoeffding,1.0,7.0,0.01570123842367748,0.885
+Abalone,MCAR,9,100,empirical Bernstein,1.0,7.0,0.01570123842367748,0.885
+Abalone,MCAR,9,300,Hoeffding,1.0,6.085,0.0050966895981704565,0.985
+Abalone,MCAR,9,300,empirical Bernstein,1.0,6.0,0.0050966895981704565,0.985
+Abalone,MCAR,9,1000,Hoeffding,1.0,6.0,0.0015390687489059119,1.0
+Abalone,MCAR,9,1000,empirical Bernstein,1.0,6.0,0.0015390687489059119,1.0
+Abalone,MCAR,9,3000,Hoeffding,1.0,6.0,0.000571583174757051,1.0
+Abalone,MCAR,9,3000,empirical Bernstein,1.0,5.97,0.000571583174757051,1.0
+Abalone,MNAR 0.75,5,30,Hoeffding,1.0,7.0,0.02766822727489176,0.805
+Abalone,MNAR 0.75,5,30,empirical Bernstein,1.0,7.0,0.02766822727489176,0.805
+Abalone,MNAR 0.75,5,100,Hoeffding,1.0,7.0,0.006900371716057452,0.95
+Abalone,MNAR 0.75,5,100,empirical Bernstein,1.0,7.0,0.006900371716057452,0.95
+Abalone,MNAR 0.75,5,300,Hoeffding,1.0,7.0,0.0006375921115753736,1.0
+Abalone,MNAR 0.75,5,300,empirical Bernstein,1.0,6.17,0.0006375921115753736,1.0
+Abalone,MNAR 0.75,5,1000,Hoeffding,1.0,6.0,0.0,1.0
+Abalone,MNAR 0.75,5,1000,empirical Bernstein,1.0,3.965,0.0,1.0
+Abalone,MNAR 0.75,5,3000,Hoeffding,1.0,4.995,0.0,1.0
+Abalone,MNAR 0.75,5,3000,empirical Bernstein,1.0,3.0,0.0,1.0
+Abalone,MNAR 0.75,6,30,Hoeffding,1.0,7.0,0.01786401599023693,0.96
+Abalone,MNAR 0.75,6,30,empirical Bernstein,1.0,7.0,0.01786401599023693,0.96
+Abalone,MNAR 0.75,6,100,Hoeffding,1.0,7.0,0.006679193112882651,0.995
+Abalone,MNAR 0.75,6,100,empirical Bernstein,1.0,7.0,0.006679193112882651,0.995
+Abalone,MNAR 0.75,6,300,Hoeffding,1.0,7.0,0.0017912060855658773,1.0
+Abalone,MNAR 0.75,6,300,empirical Bernstein,1.0,6.05,0.0017912060855658773,1.0
+Abalone,MNAR 0.75,6,1000,Hoeffding,1.0,6.0,0.0005373618256697632,1.0
+Abalone,MNAR 0.75,6,1000,empirical Bernstein,1.0,3.025,0.0005373618256697632,1.0
+Abalone,MNAR 0.75,6,3000,Hoeffding,1.0,4.385,0.0,1.0
+Abalone,MNAR 0.75,6,3000,empirical Bernstein,1.0,2.0,0.0,1.0
+Abalone,MNAR 0.75,7,30,Hoeffding,1.0,7.0,0.02105158114320519,0.93
+Abalone,MNAR 0.75,7,30,empirical Bernstein,1.0,7.0,0.02105158114320519,0.93
+Abalone,MNAR 0.75,7,100,Hoeffding,1.0,7.0,0.005983751678426403,0.995
+Abalone,MNAR 0.75,7,100,empirical Bernstein,1.0,7.0,0.005983751678426403,0.995
+Abalone,MNAR 0.75,7,300,Hoeffding,1.0,7.0,0.0002449457065546223,1.0
+Abalone,MNAR 0.75,7,300,empirical Bernstein,1.0,6.065,0.0002449457065546223,1.0
+Abalone,MNAR 0.75,7,1000,Hoeffding,1.0,6.0,0.0,1.0
+Abalone,MNAR 0.75,7,1000,empirical Bernstein,1.0,3.72,0.0,1.0
+Abalone,MNAR 0.75,7,3000,Hoeffding,1.0,4.865,0.0,1.0
+Abalone,MNAR 0.75,7,3000,empirical Bernstein,1.0,2.01,0.0,1.0
+Abalone,MNAR 0.75,8,30,Hoeffding,1.0,7.0,0.029966095459740286,0.88
+Abalone,MNAR 0.75,8,30,empirical Bernstein,1.0,7.0,0.029966095459740286,0.88
+Abalone,MNAR 0.75,8,100,Hoeffding,1.0,7.0,0.005798621819470607,0.99
+Abalone,MNAR 0.75,8,100,empirical Bernstein,1.0,7.0,0.005798621819470607,0.99
+Abalone,MNAR 0.75,8,300,Hoeffding,1.0,7.0,0.0004913666841607678,1.0
+Abalone,MNAR 0.75,8,300,empirical Bernstein,1.0,6.13,0.0004913666841607678,1.0
+Abalone,MNAR 0.75,8,1000,Hoeffding,1.0,6.0,0.0,1.0
+Abalone,MNAR 0.75,8,1000,empirical Bernstein,1.0,3.9,0.0,1.0
+Abalone,MNAR 0.75,8,3000,Hoeffding,1.0,5.615,0.0,1.0
+Abalone,MNAR 0.75,8,3000,empirical Bernstein,1.0,2.175,0.0,1.0
+Abalone,MNAR 0.75,9,30,Hoeffding,1.0,7.0,0.03290373895089364,0.66
+Abalone,MNAR 0.75,9,30,empirical Bernstein,1.0,7.0,0.03290373895089364,0.66
+Abalone,MNAR 0.75,9,100,Hoeffding,1.0,7.0,0.006854523341422059,0.875
+Abalone,MNAR 0.75,9,100,empirical Bernstein,1.0,7.0,0.006854523341422059,0.875
+Abalone,MNAR 0.75,9,300,Hoeffding,1.0,7.0,0.00025469845745051625,0.995
+Abalone,MNAR 0.75,9,300,empirical Bernstein,1.0,6.06,0.00025469845745051625,0.995
+Abalone,MNAR 0.75,9,1000,Hoeffding,1.0,6.0,0.0,1.0
+Abalone,MNAR 0.75,9,1000,empirical Bernstein,1.0,3.995,0.0,1.0
+Abalone,MNAR 0.75,9,3000,Hoeffding,1.0,5.55,0.0,1.0
+Abalone,MNAR 0.75,9,3000,empirical Bernstein,1.0,2.54,0.0,1.0
+Abalone,MNAR 1.5,5,30,Hoeffding,1.0,7.0,0.012223214908435682,0.83
+Abalone,MNAR 1.5,5,30,empirical Bernstein,1.0,7.0,0.012223214908435682,0.83
+Abalone,MNAR 1.5,5,100,Hoeffding,1.0,7.0,0.003954569529199779,0.945
+Abalone,MNAR 1.5,5,100,empirical Bernstein,1.0,7.0,0.003954569529199779,0.945
+Abalone,MNAR 1.5,5,300,Hoeffding,1.0,6.875,0.0,1.0
+Abalone,MNAR 1.5,5,300,empirical Bernstein,1.0,5.23,0.0,1.0
+Abalone,MNAR 1.5,5,1000,Hoeffding,1.0,3.405,0.0,1.0
+Abalone,MNAR 1.5,5,1000,empirical Bernstein,1.0,2.0,0.0,1.0
+Abalone,MNAR 1.5,5,3000,Hoeffding,1.0,2.31,0.0,1.0
+Abalone,MNAR 1.5,5,3000,empirical Bernstein,1.0,2.0,0.0,1.0
+Abalone,MNAR 1.5,6,30,Hoeffding,1.0,7.0,0.009848789763806381,0.855
+Abalone,MNAR 1.5,6,30,empirical Bernstein,1.0,7.0,0.009848789763806381,0.855
+Abalone,MNAR 1.5,6,100,Hoeffding,1.0,7.0,0.003396134401312545,0.95
+Abalone,MNAR 1.5,6,100,empirical Bernstein,1.0,7.0,0.003396134401312545,0.95
+Abalone,MNAR 1.5,6,300,Hoeffding,1.0,6.555,0.0,1.0
+Abalone,MNAR 1.5,6,300,empirical Bernstein,1.0,5.465,0.0,1.0
+Abalone,MNAR 1.5,6,1000,Hoeffding,1.0,3.82,0.0,1.0
+Abalone,MNAR 1.5,6,1000,empirical Bernstein,1.0,2.0,0.0,1.0
+Abalone,MNAR 1.5,6,3000,Hoeffding,1.0,2.57,0.0,1.0
+Abalone,MNAR 1.5,6,3000,empirical Bernstein,1.0,2.0,0.0,1.0
+Abalone,MNAR 1.5,7,30,Hoeffding,1.0,7.0,0.008585255770284352,0.935
+Abalone,MNAR 1.5,7,30,empirical Bernstein,1.0,7.0,0.008585255770284352,0.935
+Abalone,MNAR 1.5,7,100,Hoeffding,1.0,7.0,0.0013208085800437462,0.99
+Abalone,MNAR 1.5,7,100,empirical Bernstein,1.0,7.0,0.0013208085800437462,0.99
+Abalone,MNAR 1.5,7,300,Hoeffding,1.0,7.0,0.0,1.0
+Abalone,MNAR 1.5,7,300,empirical Bernstein,1.0,5.41,0.0,1.0
+Abalone,MNAR 1.5,7,1000,Hoeffding,1.0,3.855,0.0,1.0
+Abalone,MNAR 1.5,7,1000,empirical Bernstein,1.0,2.0,0.0,1.0
+Abalone,MNAR 1.5,7,3000,Hoeffding,1.0,2.69,0.0,1.0
+Abalone,MNAR 1.5,7,3000,empirical Bernstein,1.0,1.02,0.0,1.0
+Abalone,MNAR 1.5,8,30,Hoeffding,1.0,7.0,0.010983428967087676,0.83
+Abalone,MNAR 1.5,8,30,empirical Bernstein,1.0,7.0,0.010983428967087676,0.83
+Abalone,MNAR 1.5,8,100,Hoeffding,1.0,7.0,0.0012921681137750207,0.98
+Abalone,MNAR 1.5,8,100,empirical Bernstein,1.0,7.0,0.0012921681137750207,0.98
+Abalone,MNAR 1.5,8,300,Hoeffding,1.0,6.715,0.0,1.0
+Abalone,MNAR 1.5,8,300,empirical Bernstein,1.0,5.185,0.0,1.0
+Abalone,MNAR 1.5,8,1000,Hoeffding,1.0,3.795,0.0,1.0
+Abalone,MNAR 1.5,8,1000,empirical Bernstein,1.0,2.0,0.0,1.0
+Abalone,MNAR 1.5,8,3000,Hoeffding,1.0,2.0,0.0,1.0
+Abalone,MNAR 1.5,8,3000,empirical Bernstein,1.0,2.0,0.0,1.0
+Abalone,MNAR 1.5,9,30,Hoeffding,1.0,7.0,0.014732781644791068,0.885
+Abalone,MNAR 1.5,9,30,empirical Bernstein,1.0,7.0,0.014732781644791068,0.885
+Abalone,MNAR 1.5,9,100,Hoeffding,1.0,7.0,0.0,1.0
+Abalone,MNAR 1.5,9,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Abalone,MNAR 1.5,9,300,Hoeffding,1.0,6.97,0.0,1.0
+Abalone,MNAR 1.5,9,300,empirical Bernstein,1.0,5.395,0.0,1.0
+Abalone,MNAR 1.5,9,1000,Hoeffding,1.0,3.99,0.0,1.0
+Abalone,MNAR 1.5,9,1000,empirical Bernstein,1.0,2.0,0.0,1.0
+Abalone,MNAR 1.5,9,3000,Hoeffding,1.0,2.785,0.0,1.0
+Abalone,MNAR 1.5,9,3000,empirical Bernstein,1.0,1.005,0.0,1.0
+Abalone,MNAR 3,5,30,Hoeffding,1.0,7.0,0.0029341231603987627,0.985
+Abalone,MNAR 3,5,30,empirical Bernstein,1.0,7.0,0.0029341231603987627,0.985
+Abalone,MNAR 3,5,100,Hoeffding,1.0,7.0,0.0009780410534662542,0.995
+Abalone,MNAR 3,5,100,empirical Bernstein,1.0,7.0,0.0009780410534662542,0.995
+Abalone,MNAR 3,5,300,Hoeffding,1.0,5.44,0.0,1.0
+Abalone,MNAR 3,5,300,empirical Bernstein,1.0,2.17,0.0,1.0
+Abalone,MNAR 3,5,1000,Hoeffding,1.0,2.0,0.0,1.0
+Abalone,MNAR 3,5,1000,empirical Bernstein,1.0,2.0,0.0,1.0
+Abalone,MNAR 3,5,3000,Hoeffding,1.0,2.0,0.0,1.0
+Abalone,MNAR 3,5,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Abalone,MNAR 3,6,30,Hoeffding,1.0,7.0,0.011603713352237803,0.925
+Abalone,MNAR 3,6,30,empirical Bernstein,1.0,7.0,0.011603713352237803,0.925
+Abalone,MNAR 3,6,100,Hoeffding,1.0,7.0,0.0,1.0
+Abalone,MNAR 3,6,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Abalone,MNAR 3,6,300,Hoeffding,1.0,5.56,0.0,1.0
+Abalone,MNAR 3,6,300,empirical Bernstein,1.0,2.51,0.0,1.0
+Abalone,MNAR 3,6,1000,Hoeffding,1.0,2.0,0.0,1.0
+Abalone,MNAR 3,6,1000,empirical Bernstein,1.0,2.0,0.0,1.0
+Abalone,MNAR 3,6,3000,Hoeffding,1.0,2.0,0.0,1.0
+Abalone,MNAR 3,6,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Abalone,MNAR 3,7,30,Hoeffding,1.0,7.0,0.009122179698996624,0.935
+Abalone,MNAR 3,7,30,empirical Bernstein,1.0,7.0,0.009122179698996624,0.935
+Abalone,MNAR 3,7,100,Hoeffding,1.0,7.0,0.0,1.0
+Abalone,MNAR 3,7,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Abalone,MNAR 3,7,300,Hoeffding,1.0,5.82,0.0,1.0
+Abalone,MNAR 3,7,300,empirical Bernstein,1.0,2.375,0.0,1.0
+Abalone,MNAR 3,7,1000,Hoeffding,1.0,2.0,0.0,1.0
+Abalone,MNAR 3,7,1000,empirical Bernstein,1.0,2.0,0.0,1.0
+Abalone,MNAR 3,7,3000,Hoeffding,1.0,2.0,0.0,1.0
+Abalone,MNAR 3,7,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Abalone,MNAR 3,8,30,Hoeffding,1.0,7.0,0.007419506937060083,0.96
+Abalone,MNAR 3,8,30,empirical Bernstein,1.0,7.0,0.007419506937060083,0.96
+Abalone,MNAR 3,8,100,Hoeffding,1.0,7.0,0.0,1.0
+Abalone,MNAR 3,8,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Abalone,MNAR 3,8,300,Hoeffding,1.0,5.585,0.0,1.0
+Abalone,MNAR 3,8,300,empirical Bernstein,1.0,2.25,0.0,1.0
+Abalone,MNAR 3,8,1000,Hoeffding,1.0,2.0,0.0,1.0
+Abalone,MNAR 3,8,1000,empirical Bernstein,1.0,2.0,0.0,1.0
+Abalone,MNAR 3,8,3000,Hoeffding,1.0,2.0,0.0,1.0
+Abalone,MNAR 3,8,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Abalone,MNAR 3,9,30,Hoeffding,1.0,7.0,0.009809800863328047,0.955
+Abalone,MNAR 3,9,30,empirical Bernstein,1.0,7.0,0.009809800863328047,0.955
+Abalone,MNAR 3,9,100,Hoeffding,1.0,7.0,0.0,1.0
+Abalone,MNAR 3,9,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Abalone,MNAR 3,9,300,Hoeffding,1.0,5.095,0.0,1.0
+Abalone,MNAR 3,9,300,empirical Bernstein,1.0,2.05,0.0,1.0
+Abalone,MNAR 3,9,1000,Hoeffding,1.0,2.0,0.0,1.0
+Abalone,MNAR 3,9,1000,empirical Bernstein,1.0,2.0,0.0,1.0
+Abalone,MNAR 3,9,3000,Hoeffding,1.0,2.0,0.0,1.0
+Abalone,MNAR 3,9,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Banknote,MCAR,5,30,Hoeffding,1.0,7.0,0.017607122494609016,1.0
+Banknote,MCAR,5,30,empirical Bernstein,1.0,7.0,0.017607122494609016,1.0
+Banknote,MCAR,5,100,Hoeffding,1.0,7.0,0.009614386321280229,1.0
+Banknote,MCAR,5,100,empirical Bernstein,1.0,7.0,0.009614386321280229,1.0
+Banknote,MCAR,5,300,Hoeffding,1.0,7.0,0.0026972646761366024,1.0
+Banknote,MCAR,5,300,empirical Bernstein,1.0,6.145,0.0026972646761366024,1.0
+Banknote,MCAR,5,1000,Hoeffding,1.0,6.0,0.00034749646027530835,1.0
+Banknote,MCAR,5,1000,empirical Bernstein,1.0,3.0,0.00034749646027530835,1.0
+Banknote,MCAR,5,3000,Hoeffding,1.0,3.91,0.0,1.0
+Banknote,MCAR,5,3000,empirical Bernstein,1.0,3.0,0.0,1.0
+Banknote,MCAR,6,30,Hoeffding,1.0,7.0,0.018739597819490063,0.975
+Banknote,MCAR,6,30,empirical Bernstein,1.0,7.0,0.018739597819490063,0.975
+Banknote,MCAR,6,100,Hoeffding,1.0,7.0,0.00873591611815839,1.0
+Banknote,MCAR,6,100,empirical Bernstein,1.0,7.0,0.00873591611815839,1.0
+Banknote,MCAR,6,300,Hoeffding,1.0,7.0,0.004559141165938264,1.0
+Banknote,MCAR,6,300,empirical Bernstein,1.0,6.29,0.004559141165938264,1.0
+Banknote,MCAR,6,1000,Hoeffding,1.0,6.0,0.001319903761932546,1.0
+Banknote,MCAR,6,1000,empirical Bernstein,1.0,3.02,0.001319903761932546,1.0
+Banknote,MCAR,6,3000,Hoeffding,1.0,4.09,8.71074040222819e-05,1.0
+Banknote,MCAR,6,3000,empirical Bernstein,1.0,3.0,8.71074040222819e-05,1.0
+Banknote,MCAR,7,30,Hoeffding,1.0,7.0,0.010395131023696477,0.995
+Banknote,MCAR,7,30,empirical Bernstein,1.0,7.0,0.010395131023696477,0.995
+Banknote,MCAR,7,100,Hoeffding,1.0,7.0,0.007370037022424321,1.0
+Banknote,MCAR,7,100,empirical Bernstein,1.0,7.0,0.007370037022424321,1.0
+Banknote,MCAR,7,300,Hoeffding,1.0,7.0,0.0039229472968791,1.0
+Banknote,MCAR,7,300,empirical Bernstein,1.0,6.22,0.0039229472968791,1.0
+Banknote,MCAR,7,1000,Hoeffding,1.0,6.0,0.0013076490989597,1.0
+Banknote,MCAR,7,1000,empirical Bernstein,1.0,3.025,0.0013076490989597,1.0
+Banknote,MCAR,7,3000,Hoeffding,1.0,4.0,9.242128084731349e-05,1.0
+Banknote,MCAR,7,3000,empirical Bernstein,1.0,3.0,9.242128084731349e-05,1.0
+Banknote,MCAR,8,30,Hoeffding,1.0,7.0,0.009080438358109255,0.995
+Banknote,MCAR,8,30,empirical Bernstein,1.0,7.0,0.009080438358109255,0.995
+Banknote,MCAR,8,100,Hoeffding,1.0,7.0,0.004356608262878057,1.0
+Banknote,MCAR,8,100,empirical Bernstein,1.0,7.0,0.004356608262878057,1.0
+Banknote,MCAR,8,300,Hoeffding,1.0,7.0,0.0016298036576997976,1.0
+Banknote,MCAR,8,300,empirical Bernstein,1.0,6.76,0.0016298036576997976,1.0
+Banknote,MCAR,8,1000,Hoeffding,1.0,6.005,0.0007919644459201769,1.0
+Banknote,MCAR,8,1000,empirical Bernstein,1.0,3.0,0.0007919644459201769,1.0
+Banknote,MCAR,8,3000,Hoeffding,1.0,3.545,0.0007296751074770169,1.0
+Banknote,MCAR,8,3000,empirical Bernstein,1.0,3.0,0.0007296751074770169,1.0
+Banknote,MCAR,9,30,Hoeffding,1.0,7.0,0.0072012332180333045,1.0
+Banknote,MCAR,9,30,empirical Bernstein,1.0,7.0,0.0072012332180333045,1.0
+Banknote,MCAR,9,100,Hoeffding,1.0,7.0,0.003310675062751137,1.0
+Banknote,MCAR,9,100,empirical Bernstein,1.0,7.0,0.003310675062751137,1.0
+Banknote,MCAR,9,300,Hoeffding,1.0,7.0,0.0007223764752222006,1.0
+Banknote,MCAR,9,300,empirical Bernstein,1.0,6.65,0.0007223764752222006,1.0
+Banknote,MCAR,9,1000,Hoeffding,1.0,6.0,0.00018743744329585254,1.0
+Banknote,MCAR,9,1000,empirical Bernstein,1.0,3.025,0.00018743744329585254,1.0
+Banknote,MCAR,9,3000,Hoeffding,1.0,4.0,0.00016220547977525702,1.0
+Banknote,MCAR,9,3000,empirical Bernstein,1.0,3.0,0.00016220547977525702,1.0
+Banknote,MNAR 0.75,5,30,Hoeffding,1.0,7.0,0.019463493840232646,0.915
+Banknote,MNAR 0.75,5,30,empirical Bernstein,1.0,7.0,0.019463493840232646,0.915
+Banknote,MNAR 0.75,5,100,Hoeffding,1.0,7.0,0.0034718412177651967,1.0
+Banknote,MNAR 0.75,5,100,empirical Bernstein,1.0,7.0,0.0034718412177651967,1.0
+Banknote,MNAR 0.75,5,300,Hoeffding,1.0,7.0,0.0028790878391223586,1.0
+Banknote,MNAR 0.75,5,300,empirical Bernstein,1.0,6.725,0.0028790878391223586,1.0
+Banknote,MNAR 0.75,5,1000,Hoeffding,1.0,5.13,0.002371013514571354,1.0
+Banknote,MNAR 0.75,5,1000,empirical Bernstein,1.0,3.0,0.002371013514571354,1.0
+Banknote,MNAR 0.75,5,3000,Hoeffding,1.0,3.0,0.0008891300679642577,1.0
+Banknote,MNAR 0.75,5,3000,empirical Bernstein,1.0,2.0,0.0008891300679642577,1.0
+Banknote,MNAR 0.75,6,30,Hoeffding,1.0,7.0,0.0179117599330684,0.93
+Banknote,MNAR 0.75,6,30,empirical Bernstein,1.0,7.0,0.0179117599330684,0.93
+Banknote,MNAR 0.75,6,100,Hoeffding,1.0,7.0,0.007638542738746943,0.99
+Banknote,MNAR 0.75,6,100,empirical Bernstein,1.0,7.0,0.007638542738746943,0.99
+Banknote,MNAR 0.75,6,300,Hoeffding,1.0,7.0,0.004047256498652381,1.0
+Banknote,MNAR 0.75,6,300,empirical Bernstein,1.0,6.685,0.004047256498652381,1.0
+Banknote,MNAR 0.75,6,1000,Hoeffding,1.0,4.83,0.002529535311657738,1.0
+Banknote,MNAR 0.75,6,1000,empirical Bernstein,1.0,3.0,0.002529535311657738,1.0
+Banknote,MNAR 0.75,6,3000,Hoeffding,1.0,3.0,0.0007949968122352891,1.0
+Banknote,MNAR 0.75,6,3000,empirical Bernstein,1.0,2.0,0.0007949968122352891,1.0
+Banknote,MNAR 0.75,7,30,Hoeffding,1.0,7.0,0.019313335223799633,1.0
+Banknote,MNAR 0.75,7,30,empirical Bernstein,1.0,7.0,0.019313335223799633,1.0
+Banknote,MNAR 0.75,7,100,Hoeffding,1.0,7.0,0.015437558017265112,1.0
+Banknote,MNAR 0.75,7,100,empirical Bernstein,1.0,7.0,0.015437558017265112,1.0
+Banknote,MNAR 0.75,7,300,Hoeffding,1.0,7.0,0.009732523534474626,1.0
+Banknote,MNAR 0.75,7,300,empirical Bernstein,1.0,6.97,0.009732523534474626,1.0
+Banknote,MNAR 0.75,7,1000,Hoeffding,1.0,6.79,0.0016758204098202168,1.0
+Banknote,MNAR 0.75,7,1000,empirical Bernstein,1.0,3.0,0.0016758204098202168,1.0
+Banknote,MNAR 0.75,7,3000,Hoeffding,1.0,3.0,0.000334474073449591,1.0
+Banknote,MNAR 0.75,7,3000,empirical Bernstein,1.0,3.0,0.000334474073449591,1.0
+Banknote,MNAR 0.75,8,30,Hoeffding,1.0,7.0,0.03419383564273167,0.765
+Banknote,MNAR 0.75,8,30,empirical Bernstein,1.0,7.0,0.03419383564273167,0.765
+Banknote,MNAR 0.75,8,100,Hoeffding,1.0,7.0,0.014952632324495443,0.945
+Banknote,MNAR 0.75,8,100,empirical Bernstein,1.0,7.0,0.014952632324495443,0.945
+Banknote,MNAR 0.75,8,300,Hoeffding,1.0,7.0,0.0023053278208077952,0.99
+Banknote,MNAR 0.75,8,300,empirical Bernstein,1.0,6.87,0.0023053278208077952,0.99
+Banknote,MNAR 0.75,8,1000,Hoeffding,1.0,5.52,0.0,1.0
+Banknote,MNAR 0.75,8,1000,empirical Bernstein,1.0,3.0,0.0,1.0
+Banknote,MNAR 0.75,8,3000,Hoeffding,1.0,3.0,0.0,1.0
+Banknote,MNAR 0.75,8,3000,empirical Bernstein,1.0,2.45,0.0,1.0
+Banknote,MNAR 0.75,9,30,Hoeffding,1.0,7.0,0.017070257725184078,0.845
+Banknote,MNAR 0.75,9,30,empirical Bernstein,1.0,7.0,0.017070257725184078,0.845
+Banknote,MNAR 0.75,9,100,Hoeffding,1.0,7.0,0.004408817729537089,0.96
+Banknote,MNAR 0.75,9,100,empirical Bernstein,1.0,7.0,0.004408817729537089,0.96
+Banknote,MNAR 0.75,9,300,Hoeffding,1.0,7.0,4.649099286773151e-06,1.0
+Banknote,MNAR 0.75,9,300,empirical Bernstein,1.0,6.97,4.649099286773151e-06,1.0
+Banknote,MNAR 0.75,9,1000,Hoeffding,1.0,6.66,4.794383639484812e-06,1.0
+Banknote,MNAR 0.75,9,1000,empirical Bernstein,1.0,3.0,4.794383639484812e-06,1.0
+Banknote,MNAR 0.75,9,3000,Hoeffding,1.0,3.0,4.455386816490936e-06,1.0
+Banknote,MNAR 0.75,9,3000,empirical Bernstein,1.0,2.435,4.455386816490936e-06,1.0
+Banknote,MNAR 1.5,5,30,Hoeffding,1.0,7.0,0.009540680873871395,1.0
+Banknote,MNAR 1.5,5,30,empirical Bernstein,1.0,7.0,0.009540680873871395,1.0
+Banknote,MNAR 1.5,5,100,Hoeffding,1.0,7.0,0.006833190355610593,1.0
+Banknote,MNAR 1.5,5,100,empirical Bernstein,1.0,7.0,0.006833190355610593,1.0
+Banknote,MNAR 1.5,5,300,Hoeffding,1.0,6.23,0.0037389154775982494,1.0
+Banknote,MNAR 1.5,5,300,empirical Bernstein,1.0,4.0,0.0037389154775982494,1.0
+Banknote,MNAR 1.5,5,1000,Hoeffding,1.0,4.0,0.000902496839420267,1.0
+Banknote,MNAR 1.5,5,1000,empirical Bernstein,1.0,2.0,0.000902496839420267,1.0
+Banknote,MNAR 1.5,5,3000,Hoeffding,1.0,2.53,0.0,1.0
+Banknote,MNAR 1.5,5,3000,empirical Bernstein,1.0,2.0,0.0,1.0
+Banknote,MNAR 1.5,6,30,Hoeffding,1.0,7.0,0.010295655254792799,0.985
+Banknote,MNAR 1.5,6,30,empirical Bernstein,1.0,7.0,0.010295655254792799,0.985
+Banknote,MNAR 1.5,6,100,Hoeffding,1.0,7.0,0.002162275599535355,1.0
+Banknote,MNAR 1.5,6,100,empirical Bernstein,1.0,7.0,0.002162275599535355,1.0
+Banknote,MNAR 1.5,6,300,Hoeffding,1.0,6.935,0.0021379803680799015,1.0
+Banknote,MNAR 1.5,6,300,empirical Bernstein,1.0,4.04,0.0021379803680799015,1.0
+Banknote,MNAR 1.5,6,1000,Hoeffding,1.0,4.0,0.001311942498594485,1.0
+Banknote,MNAR 1.5,6,1000,empirical Bernstein,1.0,2.0,0.001311942498594485,1.0
+Banknote,MNAR 1.5,6,3000,Hoeffding,1.0,3.0,0.0006802664807526959,1.0
+Banknote,MNAR 1.5,6,3000,empirical Bernstein,1.0,2.0,0.0006802664807526959,1.0
+Banknote,MNAR 1.5,7,30,Hoeffding,1.0,7.0,0.02165155284618858,0.985
+Banknote,MNAR 1.5,7,30,empirical Bernstein,1.0,7.0,0.02165155284618858,0.985
+Banknote,MNAR 1.5,7,100,Hoeffding,1.0,7.0,0.00826545091694303,1.0
+Banknote,MNAR 1.5,7,100,empirical Bernstein,1.0,7.0,0.00826545091694303,1.0
+Banknote,MNAR 1.5,7,300,Hoeffding,1.0,6.935,0.002306637465193404,1.0
+Banknote,MNAR 1.5,7,300,empirical Bernstein,1.0,4.015,0.002306637465193404,1.0
+Banknote,MNAR 1.5,7,1000,Hoeffding,1.0,4.0,0.0,1.0
+Banknote,MNAR 1.5,7,1000,empirical Bernstein,1.0,2.0,0.0,1.0
+Banknote,MNAR 1.5,7,3000,Hoeffding,1.0,2.695,0.0,1.0
+Banknote,MNAR 1.5,7,3000,empirical Bernstein,1.0,2.0,0.0,1.0
+Banknote,MNAR 1.5,8,30,Hoeffding,1.0,7.0,0.008501702455664051,1.0
+Banknote,MNAR 1.5,8,30,empirical Bernstein,1.0,7.0,0.008501702455664051,1.0
+Banknote,MNAR 1.5,8,100,Hoeffding,1.0,7.0,0.006147384852557083,1.0
+Banknote,MNAR 1.5,8,100,empirical Bernstein,1.0,7.0,0.006147384852557083,1.0
+Banknote,MNAR 1.5,8,300,Hoeffding,1.0,6.93,0.004447044361424273,1.0
+Banknote,MNAR 1.5,8,300,empirical Bernstein,1.0,4.04,0.004447044361424273,1.0
+Banknote,MNAR 1.5,8,1000,Hoeffding,1.0,4.0,0.0005231816895793262,1.0
+Banknote,MNAR 1.5,8,1000,empirical Bernstein,1.0,2.0,0.0005231816895793262,1.0
+Banknote,MNAR 1.5,8,3000,Hoeffding,1.0,2.03,0.0,1.0
+Banknote,MNAR 1.5,8,3000,empirical Bernstein,1.0,2.0,0.0,1.0
+Banknote,MNAR 1.5,9,30,Hoeffding,1.0,7.0,0.0034358521761068215,0.995
+Banknote,MNAR 1.5,9,30,empirical Bernstein,1.0,7.0,0.0034358521761068215,0.995
+Banknote,MNAR 1.5,9,100,Hoeffding,1.0,7.0,0.0007479483524304576,1.0
+Banknote,MNAR 1.5,9,100,empirical Bernstein,1.0,7.0,0.0007479483524304576,1.0
+Banknote,MNAR 1.5,9,300,Hoeffding,1.0,6.955,0.0006664886308786255,1.0
+Banknote,MNAR 1.5,9,300,empirical Bernstein,1.0,4.0,0.0006664886308786255,1.0
+Banknote,MNAR 1.5,9,1000,Hoeffding,1.0,4.0,0.0006590832016466408,1.0
+Banknote,MNAR 1.5,9,1000,empirical Bernstein,1.0,2.0,0.0006590832016466408,1.0
+Banknote,MNAR 1.5,9,3000,Hoeffding,1.0,2.8,0.0006146506262547324,1.0
+Banknote,MNAR 1.5,9,3000,empirical Bernstein,1.0,2.0,0.0006146506262547324,1.0
+Banknote,MNAR 3,5,30,Hoeffding,1.0,7.0,0.001483274778693102,1.0
+Banknote,MNAR 3,5,30,empirical Bernstein,1.0,7.0,0.001483274778693102,1.0
+Banknote,MNAR 3,5,100,Hoeffding,1.0,7.0,0.001468874052686373,1.0
+Banknote,MNAR 3,5,100,empirical Bernstein,1.0,7.0,0.001468874052686373,1.0
+Banknote,MNAR 3,5,300,Hoeffding,1.0,4.69,0.0013824696966459982,1.0
+Banknote,MNAR 3,5,300,empirical Bernstein,1.0,3.245,0.0013824696966459982,1.0
+Banknote,MNAR 3,5,1000,Hoeffding,1.0,2.93,0.0012240617105719776,1.0
+Banknote,MNAR 3,5,1000,empirical Bernstein,1.0,2.0,0.0012240617105719776,1.0
+Banknote,MNAR 3,5,3000,Hoeffding,1.0,2.0,0.001065653724497957,1.0
+Banknote,MNAR 3,5,3000,empirical Bernstein,1.0,2.0,0.001065653724497957,1.0
+Banknote,MNAR 3,6,30,Hoeffding,1.0,7.0,0.011927904093071949,1.0
+Banknote,MNAR 3,6,30,empirical Bernstein,1.0,7.0,0.011927904093071949,1.0
+Banknote,MNAR 3,6,100,Hoeffding,1.0,7.0,0.00937192464455653,1.0
+Banknote,MNAR 3,6,100,empirical Bernstein,1.0,7.0,0.00937192464455653,1.0
+Banknote,MNAR 3,6,300,Hoeffding,1.0,5.995,0.006176950333912259,1.0
+Banknote,MNAR 3,6,300,empirical Bernstein,1.0,3.685,0.006176950333912259,1.0
+Banknote,MNAR 3,6,1000,Hoeffding,1.0,3.01,0.0002129982873762848,1.0
+Banknote,MNAR 3,6,1000,empirical Bernstein,1.0,2.0,0.0002129982873762848,1.0
+Banknote,MNAR 3,6,3000,Hoeffding,1.0,2.0,0.0,1.0
+Banknote,MNAR 3,6,3000,empirical Bernstein,1.0,2.0,0.0,1.0
+Banknote,MNAR 3,7,30,Hoeffding,1.0,7.0,0.005337967545269195,1.0
+Banknote,MNAR 3,7,30,empirical Bernstein,1.0,7.0,0.005337967545269195,1.0
+Banknote,MNAR 3,7,100,Hoeffding,1.0,7.0,0.004211063285712365,1.0
+Banknote,MNAR 3,7,100,empirical Bernstein,1.0,7.0,0.004211063285712365,1.0
+Banknote,MNAR 3,7,300,Hoeffding,1.0,5.52,0.003736577281688437,1.0
+Banknote,MNAR 3,7,300,empirical Bernstein,1.0,3.38,0.003736577281688437,1.0
+Banknote,MNAR 3,7,1000,Hoeffding,1.0,2.275,0.0026689837726345976,1.0
+Banknote,MNAR 3,7,1000,empirical Bernstein,1.0,2.0,0.0026689837726345976,1.0
+Banknote,MNAR 3,7,3000,Hoeffding,1.0,2.0,0.0016607010140837497,1.0
+Banknote,MNAR 3,7,3000,empirical Bernstein,1.0,2.0,0.0016607010140837497,1.0
+Banknote,MNAR 3,8,30,Hoeffding,1.0,7.0,0.0168033773995654,1.0
+Banknote,MNAR 3,8,30,empirical Bernstein,1.0,7.0,0.0168033773995654,1.0
+Banknote,MNAR 3,8,100,Hoeffding,1.0,7.0,0.011762364179695778,1.0
+Banknote,MNAR 3,8,100,empirical Bernstein,1.0,7.0,0.011762364179695778,1.0
+Banknote,MNAR 3,8,300,Hoeffding,1.0,6.09,0.0036007237284783,1.0
+Banknote,MNAR 3,8,300,empirical Bernstein,1.0,3.84,0.0036007237284783,1.0
+Banknote,MNAR 3,8,1000,Hoeffding,1.0,3.1,0.00072014474569566,1.0
+Banknote,MNAR 3,8,1000,empirical Bernstein,1.0,2.0,0.00072014474569566,1.0
+Banknote,MNAR 3,8,3000,Hoeffding,1.0,2.0,0.0,1.0
+Banknote,MNAR 3,8,3000,empirical Bernstein,1.0,2.0,0.0,1.0
+Banknote,MNAR 3,9,30,Hoeffding,1.0,7.0,0.003980135587547848,0.98
+Banknote,MNAR 3,9,30,empirical Bernstein,1.0,7.0,0.003980135587547848,0.98
+Banknote,MNAR 3,9,100,Hoeffding,1.0,7.0,0.0,1.0
+Banknote,MNAR 3,9,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Banknote,MNAR 3,9,300,Hoeffding,1.0,4.0,0.0,1.0
+Banknote,MNAR 3,9,300,empirical Bernstein,1.0,2.03,0.0,1.0
+Banknote,MNAR 3,9,1000,Hoeffding,1.0,2.0,0.0,1.0
+Banknote,MNAR 3,9,1000,empirical Bernstein,1.0,2.0,0.0,1.0
+Banknote,MNAR 3,9,3000,Hoeffding,1.0,2.0,0.0,1.0
+Banknote,MNAR 3,9,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Gas turbine,MCAR,5,30,Hoeffding,1.0,7.0,0.01742545845942369,0.95
+Gas turbine,MCAR,5,30,empirical Bernstein,1.0,7.0,0.01742545845942369,0.95
+Gas turbine,MCAR,5,100,Hoeffding,1.0,7.0,0.0036126632278063475,1.0
+Gas turbine,MCAR,5,100,empirical Bernstein,1.0,7.0,0.0036126632278063475,1.0
+Gas turbine,MCAR,5,300,Hoeffding,1.0,6.885,0.0030986381230511915,1.0
+Gas turbine,MCAR,5,300,empirical Bernstein,1.0,6.0,0.0030986381230511915,1.0
+Gas turbine,MCAR,5,1000,Hoeffding,1.0,6.0,0.0020955587489361704,1.0
+Gas turbine,MCAR,5,1000,empirical Bernstein,1.0,5.54,0.0020955587489361704,1.0
+Gas turbine,MCAR,5,3000,Hoeffding,1.0,6.0,0.001720110755647406,1.0
+Gas turbine,MCAR,5,3000,empirical Bernstein,1.0,3.0,0.001720110755647406,1.0
+Gas turbine,MCAR,6,30,Hoeffding,1.0,7.0,0.028535780509909743,0.935
+Gas turbine,MCAR,6,30,empirical Bernstein,1.0,7.0,0.028535780509909743,0.935
+Gas turbine,MCAR,6,100,Hoeffding,1.0,7.0,0.008631010116922265,0.995
+Gas turbine,MCAR,6,100,empirical Bernstein,1.0,7.0,0.008631010116922265,0.995
+Gas turbine,MCAR,6,300,Hoeffding,1.0,6.795,0.003444772300541432,1.0
+Gas turbine,MCAR,6,300,empirical Bernstein,1.0,6.0,0.003444772300541432,1.0
+Gas turbine,MCAR,6,1000,Hoeffding,1.0,6.0,0.0014761515325751962,1.0
+Gas turbine,MCAR,6,1000,empirical Bernstein,1.0,5.995,0.0014761515325751962,1.0
+Gas turbine,MCAR,6,3000,Hoeffding,1.0,6.0,0.00045420047156159883,1.0
+Gas turbine,MCAR,6,3000,empirical Bernstein,1.0,3.0,0.00045420047156159883,1.0
+Gas turbine,MCAR,7,30,Hoeffding,1.0,7.0,0.024930451090040964,0.93
+Gas turbine,MCAR,7,30,empirical Bernstein,1.0,7.0,0.024930451090040964,0.93
+Gas turbine,MCAR,7,100,Hoeffding,1.0,7.0,0.007237911249576461,0.995
+Gas turbine,MCAR,7,100,empirical Bernstein,1.0,7.0,0.007237911249576461,0.995
+Gas turbine,MCAR,7,300,Hoeffding,1.0,6.91,0.003678877016536406,1.0
+Gas turbine,MCAR,7,300,empirical Bernstein,1.0,6.0,0.003678877016536406,1.0
+Gas turbine,MCAR,7,1000,Hoeffding,1.0,6.0,0.002492506886834627,1.0
+Gas turbine,MCAR,7,1000,empirical Bernstein,1.0,5.47,0.002492506886834627,1.0
+Gas turbine,MCAR,7,3000,Hoeffding,1.0,6.0,0.0007765354671177626,1.0
+Gas turbine,MCAR,7,3000,empirical Bernstein,1.0,3.0,0.0007765354671177626,1.0
+Gas turbine,MCAR,8,30,Hoeffding,1.0,7.0,0.015820760909012646,0.97
+Gas turbine,MCAR,8,30,empirical Bernstein,1.0,7.0,0.015820760909012646,0.97
+Gas turbine,MCAR,8,100,Hoeffding,1.0,7.0,0.005945761991674713,1.0
+Gas turbine,MCAR,8,100,empirical Bernstein,1.0,7.0,0.005945761991674713,1.0
+Gas turbine,MCAR,8,300,Hoeffding,1.0,6.935,0.004830377532387513,1.0
+Gas turbine,MCAR,8,300,empirical Bernstein,1.0,6.0,0.004830377532387513,1.0
+Gas turbine,MCAR,8,1000,Hoeffding,1.0,6.0,0.002798502212668037,1.0
+Gas turbine,MCAR,8,1000,empirical Bernstein,1.0,5.465,0.002798502212668037,1.0
+Gas turbine,MCAR,8,3000,Hoeffding,1.0,6.0,0.0003814439872527775,1.0
+Gas turbine,MCAR,8,3000,empirical Bernstein,1.0,3.0,0.0003814439872527775,1.0
+Gas turbine,MCAR,9,30,Hoeffding,1.0,7.0,0.0181289843550539,0.95
+Gas turbine,MCAR,9,30,empirical Bernstein,1.0,7.0,0.0181289843550539,0.95
+Gas turbine,MCAR,9,100,Hoeffding,1.0,7.0,0.006068011789426513,0.995
+Gas turbine,MCAR,9,100,empirical Bernstein,1.0,7.0,0.006068011789426513,0.995
+Gas turbine,MCAR,9,300,Hoeffding,1.0,7.0,0.004656655913250639,1.0
+Gas turbine,MCAR,9,300,empirical Bernstein,1.0,6.0,0.004656655913250639,1.0
+Gas turbine,MCAR,9,1000,Hoeffding,1.0,6.0,0.0030007549414660583,1.0
+Gas turbine,MCAR,9,1000,empirical Bernstein,1.0,5.455,0.0030007549414660583,1.0
+Gas turbine,MCAR,9,3000,Hoeffding,1.0,6.0,0.0011263906203435635,1.0
+Gas turbine,MCAR,9,3000,empirical Bernstein,1.0,3.0,0.0011263906203435635,1.0
+Gas turbine,MNAR 0.75,5,30,Hoeffding,1.0,7.0,0.031315186751523894,0.72
+Gas turbine,MNAR 0.75,5,30,empirical Bernstein,1.0,7.0,0.031315186751523894,0.72
+Gas turbine,MNAR 0.75,5,100,Hoeffding,1.0,7.0,0.006175700620350538,0.935
+Gas turbine,MNAR 0.75,5,100,empirical Bernstein,1.0,7.0,0.006175700620350538,0.935
+Gas turbine,MNAR 0.75,5,300,Hoeffding,1.0,7.0,0.00046151893202988405,0.995
+Gas turbine,MNAR 0.75,5,300,empirical Bernstein,1.0,6.31,0.00046151893202988405,0.995
+Gas turbine,MNAR 0.75,5,1000,Hoeffding,1.0,6.0,0.0,1.0
+Gas turbine,MNAR 0.75,5,1000,empirical Bernstein,1.0,3.0,0.0,1.0
+Gas turbine,MNAR 0.75,5,3000,Hoeffding,1.0,4.0,0.0,1.0
+Gas turbine,MNAR 0.75,5,3000,empirical Bernstein,1.0,2.255,0.0,1.0
+Gas turbine,MNAR 0.75,6,30,Hoeffding,1.0,7.0,0.02466072840202463,0.76
+Gas turbine,MNAR 0.75,6,30,empirical Bernstein,1.0,7.0,0.02466072840202463,0.76
+Gas turbine,MNAR 0.75,6,100,Hoeffding,1.0,7.0,0.004229005145287849,0.955
+Gas turbine,MNAR 0.75,6,100,empirical Bernstein,1.0,7.0,0.004229005145287849,0.955
+Gas turbine,MNAR 0.75,6,300,Hoeffding,1.0,7.0,0.0,1.0
+Gas turbine,MNAR 0.75,6,300,empirical Bernstein,1.0,6.15,0.0,1.0
+Gas turbine,MNAR 0.75,6,1000,Hoeffding,1.0,6.0,0.0,1.0
+Gas turbine,MNAR 0.75,6,1000,empirical Bernstein,1.0,3.015,0.0,1.0
+Gas turbine,MNAR 0.75,6,3000,Hoeffding,1.0,5.62,0.0,1.0
+Gas turbine,MNAR 0.75,6,3000,empirical Bernstein,1.0,2.2,0.0,1.0
+Gas turbine,MNAR 0.75,7,30,Hoeffding,1.0,7.0,0.02219862553721178,0.76
+Gas turbine,MNAR 0.75,7,30,empirical Bernstein,1.0,7.0,0.02219862553721178,0.76
+Gas turbine,MNAR 0.75,7,100,Hoeffding,1.0,7.0,0.005958766274858655,0.925
+Gas turbine,MNAR 0.75,7,100,empirical Bernstein,1.0,7.0,0.005958766274858655,0.925
+Gas turbine,MNAR 0.75,7,300,Hoeffding,1.0,7.0,0.0010519459459464276,0.985
+Gas turbine,MNAR 0.75,7,300,empirical Bernstein,1.0,6.07,0.0010519459459464276,0.985
+Gas turbine,MNAR 0.75,7,1000,Hoeffding,1.0,6.0,0.0,1.0
+Gas turbine,MNAR 0.75,7,1000,empirical Bernstein,1.0,3.0,0.0,1.0
+Gas turbine,MNAR 0.75,7,3000,Hoeffding,1.0,4.195,0.0,1.0
+Gas turbine,MNAR 0.75,7,3000,empirical Bernstein,1.0,2.12,0.0,1.0
+Gas turbine,MNAR 0.75,8,30,Hoeffding,1.0,7.0,0.026148156308871615,0.78
+Gas turbine,MNAR 0.75,8,30,empirical Bernstein,1.0,7.0,0.026148156308871615,0.78
+Gas turbine,MNAR 0.75,8,100,Hoeffding,1.0,7.0,0.0041461386049425585,0.955
+Gas turbine,MNAR 0.75,8,100,empirical Bernstein,1.0,7.0,0.0041461386049425585,0.955
+Gas turbine,MNAR 0.75,8,300,Hoeffding,1.0,7.0,0.0008763707540322785,0.99
+Gas turbine,MNAR 0.75,8,300,empirical Bernstein,1.0,6.515,0.0008763707540322785,0.99
+Gas turbine,MNAR 0.75,8,1000,Hoeffding,1.0,6.0,0.0,1.0
+Gas turbine,MNAR 0.75,8,1000,empirical Bernstein,1.0,3.04,0.0,1.0
+Gas turbine,MNAR 0.75,8,3000,Hoeffding,1.0,4.175,0.0,1.0
+Gas turbine,MNAR 0.75,8,3000,empirical Bernstein,1.0,2.33,0.0,1.0
+Gas turbine,MNAR 0.75,9,30,Hoeffding,1.0,7.0,0.027049113785172607,0.675
+Gas turbine,MNAR 0.75,9,30,empirical Bernstein,1.0,7.0,0.027049113785172607,0.675
+Gas turbine,MNAR 0.75,9,100,Hoeffding,1.0,7.0,0.00996563515584974,0.835
+Gas turbine,MNAR 0.75,9,100,empirical Bernstein,1.0,7.0,0.00996563515584974,0.835
+Gas turbine,MNAR 0.75,9,300,Hoeffding,1.0,7.0,0.0010757139833189422,0.98
+Gas turbine,MNAR 0.75,9,300,empirical Bernstein,1.0,6.38,0.0010757139833189422,0.98
+Gas turbine,MNAR 0.75,9,1000,Hoeffding,1.0,6.0,0.0,1.0
+Gas turbine,MNAR 0.75,9,1000,empirical Bernstein,1.0,3.005,0.0,1.0
+Gas turbine,MNAR 0.75,9,3000,Hoeffding,1.0,4.045,0.0,1.0
+Gas turbine,MNAR 0.75,9,3000,empirical Bernstein,1.0,2.49,0.0,1.0
+Gas turbine,MNAR 1.5,5,30,Hoeffding,1.0,7.0,0.016894124916614153,0.885
+Gas turbine,MNAR 1.5,5,30,empirical Bernstein,1.0,7.0,0.016894124916614153,0.885
+Gas turbine,MNAR 1.5,5,100,Hoeffding,1.0,7.0,0.0027695629483235605,0.98
+Gas turbine,MNAR 1.5,5,100,empirical Bernstein,1.0,7.0,0.0027695629483235605,0.98
+Gas turbine,MNAR 1.5,5,300,Hoeffding,1.0,7.0,0.0,1.0
+Gas turbine,MNAR 1.5,5,300,empirical Bernstein,1.0,5.87,0.0,1.0
+Gas turbine,MNAR 1.5,5,1000,Hoeffding,1.0,5.115,0.0,1.0
+Gas turbine,MNAR 1.5,5,1000,empirical Bernstein,1.0,2.985,0.0,1.0
+Gas turbine,MNAR 1.5,5,3000,Hoeffding,1.0,3.0,0.0,1.0
+Gas turbine,MNAR 1.5,5,3000,empirical Bernstein,1.0,1.67,0.0,1.0
+Gas turbine,MNAR 1.5,6,30,Hoeffding,1.0,7.0,0.015101313471713165,0.935
+Gas turbine,MNAR 1.5,6,30,empirical Bernstein,1.0,7.0,0.015101313471713165,0.935
+Gas turbine,MNAR 1.5,6,100,Hoeffding,1.0,7.0,0.0010954525033705243,0.995
+Gas turbine,MNAR 1.5,6,100,empirical Bernstein,1.0,7.0,0.0010954525033705243,0.995
+Gas turbine,MNAR 1.5,6,300,Hoeffding,1.0,7.0,0.0,1.0
+Gas turbine,MNAR 1.5,6,300,empirical Bernstein,1.0,6.035,0.0,1.0
+Gas turbine,MNAR 1.5,6,1000,Hoeffding,1.0,5.225,0.0,1.0
+Gas turbine,MNAR 1.5,6,1000,empirical Bernstein,1.0,2.605,0.0,1.0
+Gas turbine,MNAR 1.5,6,3000,Hoeffding,1.0,3.0,0.0,1.0
+Gas turbine,MNAR 1.5,6,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Gas turbine,MNAR 1.5,7,30,Hoeffding,1.0,7.0,0.018080210627439097,0.905
+Gas turbine,MNAR 1.5,7,30,empirical Bernstein,1.0,7.0,0.018080210627439097,0.905
+Gas turbine,MNAR 1.5,7,100,Hoeffding,1.0,7.0,0.0036014606292684315,0.98
+Gas turbine,MNAR 1.5,7,100,empirical Bernstein,1.0,7.0,0.0036014606292684315,0.98
+Gas turbine,MNAR 1.5,7,300,Hoeffding,1.0,7.0,0.0,1.0
+Gas turbine,MNAR 1.5,7,300,empirical Bernstein,1.0,6.375,0.0,1.0
+Gas turbine,MNAR 1.5,7,1000,Hoeffding,1.0,5.535,0.0,1.0
+Gas turbine,MNAR 1.5,7,1000,empirical Bernstein,1.0,2.925,0.0,1.0
+Gas turbine,MNAR 1.5,7,3000,Hoeffding,1.0,3.0,0.0,1.0
+Gas turbine,MNAR 1.5,7,3000,empirical Bernstein,1.0,1.02,0.0,1.0
+Gas turbine,MNAR 1.5,8,30,Hoeffding,1.0,7.0,0.0107698988730224,0.95
+Gas turbine,MNAR 1.5,8,30,empirical Bernstein,1.0,7.0,0.0107698988730224,0.95
+Gas turbine,MNAR 1.5,8,100,Hoeffding,1.0,7.0,0.00107698988730224,0.995
+Gas turbine,MNAR 1.5,8,100,empirical Bernstein,1.0,7.0,0.00107698988730224,0.995
+Gas turbine,MNAR 1.5,8,300,Hoeffding,1.0,7.0,0.0,1.0
+Gas turbine,MNAR 1.5,8,300,empirical Bernstein,1.0,6.14,0.0,1.0
+Gas turbine,MNAR 1.5,8,1000,Hoeffding,1.0,5.565,0.0,1.0
+Gas turbine,MNAR 1.5,8,1000,empirical Bernstein,1.0,2.64,0.0,1.0
+Gas turbine,MNAR 1.5,8,3000,Hoeffding,1.0,3.0,0.0,1.0
+Gas turbine,MNAR 1.5,8,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Gas turbine,MNAR 1.5,9,30,Hoeffding,1.0,7.0,0.01997938348925834,0.9
+Gas turbine,MNAR 1.5,9,30,empirical Bernstein,1.0,7.0,0.01997938348925834,0.9
+Gas turbine,MNAR 1.5,9,100,Hoeffding,1.0,7.0,0.0018251003931357744,0.99
+Gas turbine,MNAR 1.5,9,100,empirical Bernstein,1.0,7.0,0.0018251003931357744,0.99
+Gas turbine,MNAR 1.5,9,300,Hoeffding,1.0,7.0,0.0,1.0
+Gas turbine,MNAR 1.5,9,300,empirical Bernstein,1.0,5.995,0.0,1.0
+Gas turbine,MNAR 1.5,9,1000,Hoeffding,1.0,5.08,0.0,1.0
+Gas turbine,MNAR 1.5,9,1000,empirical Bernstein,1.0,2.91,0.0,1.0
+Gas turbine,MNAR 1.5,9,3000,Hoeffding,1.0,3.0,0.0,1.0
+Gas turbine,MNAR 1.5,9,3000,empirical Bernstein,1.0,1.005,0.0,1.0
+Gas turbine,MNAR 3,5,30,Hoeffding,1.0,7.0,0.007934788033497274,0.98
+Gas turbine,MNAR 3,5,30,empirical Bernstein,1.0,7.0,0.007934788033497274,0.98
+Gas turbine,MNAR 3,5,100,Hoeffding,1.0,7.0,0.0,1.0
+Gas turbine,MNAR 3,5,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Gas turbine,MNAR 3,5,300,Hoeffding,1.0,6.095,0.0,1.0
+Gas turbine,MNAR 3,5,300,empirical Bernstein,1.0,4.92,0.0,1.0
+Gas turbine,MNAR 3,5,1000,Hoeffding,1.0,4.44,0.0,1.0
+Gas turbine,MNAR 3,5,1000,empirical Bernstein,1.0,2.0,0.0,1.0
+Gas turbine,MNAR 3,5,3000,Hoeffding,1.0,3.0,0.0,1.0
+Gas turbine,MNAR 3,5,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Gas turbine,MNAR 3,6,30,Hoeffding,1.0,7.0,0.006492079821475932,0.975
+Gas turbine,MNAR 3,6,30,empirical Bernstein,1.0,7.0,0.006492079821475932,0.975
+Gas turbine,MNAR 3,6,100,Hoeffding,1.0,7.0,0.0,1.0
+Gas turbine,MNAR 3,6,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Gas turbine,MNAR 3,6,300,Hoeffding,1.0,6.0,0.0,1.0
+Gas turbine,MNAR 3,6,300,empirical Bernstein,1.0,4.78,0.0,1.0
+Gas turbine,MNAR 3,6,1000,Hoeffding,1.0,4.135,0.0,1.0
+Gas turbine,MNAR 3,6,1000,empirical Bernstein,1.0,2.0,0.0,1.0
+Gas turbine,MNAR 3,6,3000,Hoeffding,1.0,2.0,0.0,1.0
+Gas turbine,MNAR 3,6,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Gas turbine,MNAR 3,7,30,Hoeffding,1.0,7.0,0.003666884826838164,0.99
+Gas turbine,MNAR 3,7,30,empirical Bernstein,1.0,7.0,0.003666884826838164,0.99
+Gas turbine,MNAR 3,7,100,Hoeffding,1.0,7.0,0.0,1.0
+Gas turbine,MNAR 3,7,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Gas turbine,MNAR 3,7,300,Hoeffding,1.0,5.735,0.0,1.0
+Gas turbine,MNAR 3,7,300,empirical Bernstein,1.0,4.88,0.0,1.0
+Gas turbine,MNAR 3,7,1000,Hoeffding,1.0,4.32,0.0,1.0
+Gas turbine,MNAR 3,7,1000,empirical Bernstein,1.0,2.0,0.0,1.0
+Gas turbine,MNAR 3,7,3000,Hoeffding,1.0,3.0,0.0,1.0
+Gas turbine,MNAR 3,7,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Gas turbine,MNAR 3,8,30,Hoeffding,1.0,7.0,0.01972934500925656,0.935
+Gas turbine,MNAR 3,8,30,empirical Bernstein,1.0,7.0,0.01972934500925656,0.935
+Gas turbine,MNAR 3,8,100,Hoeffding,1.0,7.0,0.0,1.0
+Gas turbine,MNAR 3,8,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Gas turbine,MNAR 3,8,300,Hoeffding,1.0,6.0,0.0,1.0
+Gas turbine,MNAR 3,8,300,empirical Bernstein,1.0,4.6,0.0,1.0
+Gas turbine,MNAR 3,8,1000,Hoeffding,1.0,4.0,0.0,1.0
+Gas turbine,MNAR 3,8,1000,empirical Bernstein,1.0,2.0,0.0,1.0
+Gas turbine,MNAR 3,8,3000,Hoeffding,1.0,2.545,0.0,1.0
+Gas turbine,MNAR 3,8,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Gas turbine,MNAR 3,9,30,Hoeffding,1.0,7.0,0.013783620148112151,0.935
+Gas turbine,MNAR 3,9,30,empirical Bernstein,1.0,7.0,0.013783620148112151,0.935
+Gas turbine,MNAR 3,9,100,Hoeffding,1.0,7.0,0.0031808354187951113,0.985
+Gas turbine,MNAR 3,9,100,empirical Bernstein,1.0,7.0,0.0031808354187951113,0.985
+Gas turbine,MNAR 3,9,300,Hoeffding,1.0,6.0,0.0,1.0
+Gas turbine,MNAR 3,9,300,empirical Bernstein,1.0,4.425,0.0,1.0
+Gas turbine,MNAR 3,9,1000,Hoeffding,1.0,3.995,0.0,1.0
+Gas turbine,MNAR 3,9,1000,empirical Bernstein,1.0,2.005,0.0,1.0
+Gas turbine,MNAR 3,9,3000,Hoeffding,1.0,3.0,0.0,1.0
+Gas turbine,MNAR 3,9,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Protein,MCAR,5,30,Hoeffding,1.0,7.0,0.014552855025973057,0.935
+Protein,MCAR,5,30,empirical Bernstein,1.0,7.0,0.014552855025973057,0.935
+Protein,MCAR,5,100,Hoeffding,1.0,7.0,0.0015172965014495965,0.995
+Protein,MCAR,5,100,empirical Bernstein,1.0,7.0,0.0015172965014495965,0.995
+Protein,MCAR,5,300,Hoeffding,1.0,6.98,0.0002354787458725527,1.0
+Protein,MCAR,5,300,empirical Bernstein,1.0,6.0,0.0002354787458725527,1.0
+Protein,MCAR,5,1000,Hoeffding,1.0,6.0,0.00023039565796113216,1.0
+Protein,MCAR,5,1000,empirical Bernstein,1.0,5.955,0.00023039565796113216,1.0
+Protein,MCAR,5,3000,Hoeffding,1.0,6.0,0.00023802469301102303,1.0
+Protein,MCAR,5,3000,empirical Bernstein,1.0,3.0,0.00023802469301102303,1.0
+Protein,MCAR,6,30,Hoeffding,1.0,7.0,0.0288008840801335,0.9
+Protein,MCAR,6,30,empirical Bernstein,1.0,7.0,0.0288008840801335,0.9
+Protein,MCAR,6,100,Hoeffding,1.0,7.0,0.009129661850433532,0.995
+Protein,MCAR,6,100,empirical Bernstein,1.0,7.0,0.009129661850433532,0.995
+Protein,MCAR,6,300,Hoeffding,1.0,6.95,0.006065644866826794,1.0
+Protein,MCAR,6,300,empirical Bernstein,1.0,6.0,0.006065644866826794,1.0
+Protein,MCAR,6,1000,Hoeffding,1.0,6.0,0.0021869670515357277,1.0
+Protein,MCAR,6,1000,empirical Bernstein,1.0,5.905,0.0021869670515357277,1.0
+Protein,MCAR,6,3000,Hoeffding,1.0,6.0,0.0005387540981051864,1.0
+Protein,MCAR,6,3000,empirical Bernstein,1.0,3.0,0.0005387540981051864,1.0
+Protein,MCAR,7,30,Hoeffding,1.0,7.0,0.009542306999596345,0.98
+Protein,MCAR,7,30,empirical Bernstein,1.0,7.0,0.009542306999596345,0.98
+Protein,MCAR,7,100,Hoeffding,1.0,7.0,0.004942103829365993,1.0
+Protein,MCAR,7,100,empirical Bernstein,1.0,7.0,0.004942103829365993,1.0
+Protein,MCAR,7,300,Hoeffding,1.0,6.705,0.004657135898910165,1.0
+Protein,MCAR,7,300,empirical Bernstein,1.0,6.0,0.004657135898910165,1.0
+Protein,MCAR,7,1000,Hoeffding,1.0,6.0,0.003122903625988327,1.0
+Protein,MCAR,7,1000,empirical Bernstein,1.0,6.0,0.003122903625988327,1.0
+Protein,MCAR,7,3000,Hoeffding,1.0,6.0,0.0017985474861870454,1.0
+Protein,MCAR,7,3000,empirical Bernstein,1.0,3.0,0.0017985474861870454,1.0
+Protein,MCAR,8,30,Hoeffding,1.0,7.0,0.011650048249217755,0.95
+Protein,MCAR,8,30,empirical Bernstein,1.0,7.0,0.011650048249217755,0.95
+Protein,MCAR,8,100,Hoeffding,1.0,7.0,0.002161539922476796,0.995
+Protein,MCAR,8,100,empirical Bernstein,1.0,7.0,0.002161539922476796,0.995
+Protein,MCAR,8,300,Hoeffding,1.0,6.975,0.0011960831467424894,1.0
+Protein,MCAR,8,300,empirical Bernstein,1.0,6.0,0.0011960831467424894,1.0
+Protein,MCAR,8,1000,Hoeffding,1.0,6.0,0.0010653859593377146,1.0
+Protein,MCAR,8,1000,empirical Bernstein,1.0,5.205,0.0010653859593377146,1.0
+Protein,MCAR,8,3000,Hoeffding,1.0,6.0,0.0009391171630338702,1.0
+Protein,MCAR,8,3000,empirical Bernstein,1.0,3.0,0.0009391171630338702,1.0
+Protein,MCAR,9,30,Hoeffding,1.0,7.0,0.03459724055319643,0.905
+Protein,MCAR,9,30,empirical Bernstein,1.0,7.0,0.03459724055319643,0.905
+Protein,MCAR,9,100,Hoeffding,1.0,7.0,0.010638917920687017,1.0
+Protein,MCAR,9,100,empirical Bernstein,1.0,7.0,0.010638917920687017,1.0
+Protein,MCAR,9,300,Hoeffding,1.0,6.98,0.005212785888715068,1.0
+Protein,MCAR,9,300,empirical Bernstein,1.0,6.0,0.005212785888715068,1.0
+Protein,MCAR,9,1000,Hoeffding,1.0,6.0,0.0015242183060444336,1.0
+Protein,MCAR,9,1000,empirical Bernstein,1.0,5.995,0.0015242183060444336,1.0
+Protein,MCAR,9,3000,Hoeffding,1.0,6.0,7.621091530222169e-05,1.0
+Protein,MCAR,9,3000,empirical Bernstein,1.0,3.0,7.621091530222169e-05,1.0
+Protein,MNAR 0.75,5,30,Hoeffding,1.0,7.0,0.024150401275966394,0.815
+Protein,MNAR 0.75,5,30,empirical Bernstein,1.0,7.0,0.024150401275966394,0.815
+Protein,MNAR 0.75,5,100,Hoeffding,1.0,7.0,0.0036385389461450713,0.97
+Protein,MNAR 0.75,5,100,empirical Bernstein,1.0,7.0,0.0036385389461450713,0.97
+Protein,MNAR 0.75,5,300,Hoeffding,1.0,7.0,0.0,1.0
+Protein,MNAR 0.75,5,300,empirical Bernstein,1.0,6.945,0.0,1.0
+Protein,MNAR 0.75,5,1000,Hoeffding,1.0,6.29,0.0,1.0
+Protein,MNAR 0.75,5,1000,empirical Bernstein,1.0,3.09,0.0,1.0
+Protein,MNAR 0.75,5,3000,Hoeffding,1.0,4.005,0.0,1.0
+Protein,MNAR 0.75,5,3000,empirical Bernstein,1.0,1.055,0.0,1.0
+Protein,MNAR 0.75,6,30,Hoeffding,1.0,7.0,0.024772921060563568,0.84
+Protein,MNAR 0.75,6,30,empirical Bernstein,1.0,7.0,0.024772921060563568,0.84
+Protein,MNAR 0.75,6,100,Hoeffding,1.0,7.0,0.0044288573310276936,0.97
+Protein,MNAR 0.75,6,100,empirical Bernstein,1.0,7.0,0.0044288573310276936,0.97
+Protein,MNAR 0.75,6,300,Hoeffding,1.0,7.0,0.0,1.0
+Protein,MNAR 0.75,6,300,empirical Bernstein,1.0,6.75,0.0,1.0
+Protein,MNAR 0.75,6,1000,Hoeffding,1.0,5.22,0.0,1.0
+Protein,MNAR 0.75,6,1000,empirical Bernstein,1.0,3.0,0.0,1.0
+Protein,MNAR 0.75,6,3000,Hoeffding,1.0,3.795,0.0,1.0
+Protein,MNAR 0.75,6,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Protein,MNAR 0.75,7,30,Hoeffding,1.0,7.0,0.024196985165584915,0.795
+Protein,MNAR 0.75,7,30,empirical Bernstein,1.0,7.0,0.024196985165584915,0.795
+Protein,MNAR 0.75,7,100,Hoeffding,1.0,7.0,0.005852741946053448,0.945
+Protein,MNAR 0.75,7,100,empirical Bernstein,1.0,7.0,0.005852741946053448,0.945
+Protein,MNAR 0.75,7,300,Hoeffding,1.0,7.0,0.0,1.0
+Protein,MNAR 0.75,7,300,empirical Bernstein,1.0,6.98,0.0,1.0
+Protein,MNAR 0.75,7,1000,Hoeffding,1.0,6.64,0.0,1.0
+Protein,MNAR 0.75,7,1000,empirical Bernstein,1.0,3.325,0.0,1.0
+Protein,MNAR 0.75,7,3000,Hoeffding,1.0,4.0,0.0,1.0
+Protein,MNAR 0.75,7,3000,empirical Bernstein,1.0,1.78,0.0,1.0
+Protein,MNAR 0.75,8,30,Hoeffding,1.0,7.0,0.027489684110875205,0.75
+Protein,MNAR 0.75,8,30,empirical Bernstein,1.0,7.0,0.027489684110875205,0.75
+Protein,MNAR 0.75,8,100,Hoeffding,1.0,7.0,0.005668912355717677,0.94
+Protein,MNAR 0.75,8,100,empirical Bernstein,1.0,7.0,0.005668912355717677,0.94
+Protein,MNAR 0.75,8,300,Hoeffding,1.0,7.0,0.0,1.0
+Protein,MNAR 0.75,8,300,empirical Bernstein,1.0,6.965,0.0,1.0
+Protein,MNAR 0.75,8,1000,Hoeffding,1.0,6.42,0.0,1.0
+Protein,MNAR 0.75,8,1000,empirical Bernstein,1.0,3.0,0.0,1.0
+Protein,MNAR 0.75,8,3000,Hoeffding,1.0,4.0,0.0,1.0
+Protein,MNAR 0.75,8,3000,empirical Bernstein,1.0,1.87,0.0,1.0
+Protein,MNAR 0.75,9,30,Hoeffding,1.0,7.0,0.01817610774914646,0.87
+Protein,MNAR 0.75,9,30,empirical Bernstein,1.0,7.0,0.01817610774914646,0.87
+Protein,MNAR 0.75,9,100,Hoeffding,1.0,7.0,0.0030477687278070544,0.97
+Protein,MNAR 0.75,9,100,empirical Bernstein,1.0,7.0,0.0030477687278070544,0.97
+Protein,MNAR 0.75,9,300,Hoeffding,1.0,7.0,0.0,1.0
+Protein,MNAR 0.75,9,300,empirical Bernstein,1.0,6.975,0.0,1.0
+Protein,MNAR 0.75,9,1000,Hoeffding,1.0,6.69,0.0,1.0
+Protein,MNAR 0.75,9,1000,empirical Bernstein,1.0,3.1,0.0,1.0
+Protein,MNAR 0.75,9,3000,Hoeffding,1.0,4.0,0.0,1.0
+Protein,MNAR 0.75,9,3000,empirical Bernstein,1.0,1.2,0.0,1.0
+Protein,MNAR 1.5,5,30,Hoeffding,1.0,7.0,0.006320925869215027,0.975
+Protein,MNAR 1.5,5,30,empirical Bernstein,1.0,7.0,0.006320925869215027,0.975
+Protein,MNAR 1.5,5,100,Hoeffding,1.0,7.0,0.0,1.0
+Protein,MNAR 1.5,5,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Protein,MNAR 1.5,5,300,Hoeffding,1.0,6.67,0.0,1.0
+Protein,MNAR 1.5,5,300,empirical Bernstein,1.0,5.78,0.0,1.0
+Protein,MNAR 1.5,5,1000,Hoeffding,1.0,4.365,0.0,1.0
+Protein,MNAR 1.5,5,1000,empirical Bernstein,1.0,1.96,0.0,1.0
+Protein,MNAR 1.5,5,3000,Hoeffding,1.0,2.6,0.0,1.0
+Protein,MNAR 1.5,5,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Protein,MNAR 1.5,6,30,Hoeffding,1.0,7.0,0.013754702738110268,0.94
+Protein,MNAR 1.5,6,30,empirical Bernstein,1.0,7.0,0.013754702738110268,0.94
+Protein,MNAR 1.5,6,100,Hoeffding,1.0,7.0,0.0,1.0
+Protein,MNAR 1.5,6,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Protein,MNAR 1.5,6,300,Hoeffding,1.0,6.89,0.0,1.0
+Protein,MNAR 1.5,6,300,empirical Bernstein,1.0,5.28,0.0,1.0
+Protein,MNAR 1.5,6,1000,Hoeffding,1.0,4.04,0.0,1.0
+Protein,MNAR 1.5,6,1000,empirical Bernstein,1.0,1.995,0.0,1.0
+Protein,MNAR 1.5,6,3000,Hoeffding,1.0,2.755,0.0,1.0
+Protein,MNAR 1.5,6,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Protein,MNAR 1.5,7,30,Hoeffding,1.0,7.0,0.005245758889999848,0.98
+Protein,MNAR 1.5,7,30,empirical Bernstein,1.0,7.0,0.005245758889999848,0.98
+Protein,MNAR 1.5,7,100,Hoeffding,1.0,7.0,0.0,1.0
+Protein,MNAR 1.5,7,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Protein,MNAR 1.5,7,300,Hoeffding,1.0,6.865,0.0,1.0
+Protein,MNAR 1.5,7,300,empirical Bernstein,1.0,5.68,0.0,1.0
+Protein,MNAR 1.5,7,1000,Hoeffding,1.0,4.905,0.0,1.0
+Protein,MNAR 1.5,7,1000,empirical Bernstein,1.0,1.865,0.0,1.0
+Protein,MNAR 1.5,7,3000,Hoeffding,1.0,2.99,0.0,1.0
+Protein,MNAR 1.5,7,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Protein,MNAR 1.5,8,30,Hoeffding,1.0,7.0,0.010399137476008695,0.965
+Protein,MNAR 1.5,8,30,empirical Bernstein,1.0,7.0,0.010399137476008695,0.965
+Protein,MNAR 1.5,8,100,Hoeffding,1.0,7.0,0.0,1.0
+Protein,MNAR 1.5,8,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Protein,MNAR 1.5,8,300,Hoeffding,1.0,6.975,0.0,1.0
+Protein,MNAR 1.5,8,300,empirical Bernstein,1.0,5.21,0.0,1.0
+Protein,MNAR 1.5,8,1000,Hoeffding,1.0,4.17,0.0,1.0
+Protein,MNAR 1.5,8,1000,empirical Bernstein,1.0,1.99,0.0,1.0
+Protein,MNAR 1.5,8,3000,Hoeffding,1.0,2.965,0.0,1.0
+Protein,MNAR 1.5,8,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Protein,MNAR 1.5,9,30,Hoeffding,1.0,7.0,0.01034599015229346,0.95
+Protein,MNAR 1.5,9,30,empirical Bernstein,1.0,7.0,0.01034599015229346,0.95
+Protein,MNAR 1.5,9,100,Hoeffding,1.0,7.0,0.0,1.0
+Protein,MNAR 1.5,9,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Protein,MNAR 1.5,9,300,Hoeffding,1.0,6.335,0.0,1.0
+Protein,MNAR 1.5,9,300,empirical Bernstein,1.0,5.315,0.0,1.0
+Protein,MNAR 1.5,9,1000,Hoeffding,1.0,3.99,0.0,1.0
+Protein,MNAR 1.5,9,1000,empirical Bernstein,1.0,2.005,0.0,1.0
+Protein,MNAR 1.5,9,3000,Hoeffding,1.0,3.0,0.0,1.0
+Protein,MNAR 1.5,9,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Protein,MNAR 3,5,30,Hoeffding,1.0,7.0,0.004217006388422937,0.99
+Protein,MNAR 3,5,30,empirical Bernstein,1.0,7.0,0.004217006388422937,0.99
+Protein,MNAR 3,5,100,Hoeffding,1.0,7.0,0.0,1.0
+Protein,MNAR 3,5,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Protein,MNAR 3,5,300,Hoeffding,1.0,6.0,0.0,1.0
+Protein,MNAR 3,5,300,empirical Bernstein,1.0,3.115,0.0,1.0
+Protein,MNAR 3,5,1000,Hoeffding,1.0,3.0,0.0,1.0
+Protein,MNAR 3,5,1000,empirical Bernstein,1.0,1.01,0.0,1.0
+Protein,MNAR 3,5,3000,Hoeffding,1.0,2.0,0.0,1.0
+Protein,MNAR 3,5,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Protein,MNAR 3,6,30,Hoeffding,1.0,7.0,0.0033251867196226435,0.99
+Protein,MNAR 3,6,30,empirical Bernstein,1.0,7.0,0.0033251867196226435,0.99
+Protein,MNAR 3,6,100,Hoeffding,1.0,7.0,0.0,1.0
+Protein,MNAR 3,6,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Protein,MNAR 3,6,300,Hoeffding,1.0,5.97,0.0,1.0
+Protein,MNAR 3,6,300,empirical Bernstein,1.0,3.07,0.0,1.0
+Protein,MNAR 3,6,1000,Hoeffding,1.0,2.995,0.0,1.0
+Protein,MNAR 3,6,1000,empirical Bernstein,1.0,1.95,0.0,1.0
+Protein,MNAR 3,6,3000,Hoeffding,1.0,2.0,0.0,1.0
+Protein,MNAR 3,6,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Protein,MNAR 3,7,30,Hoeffding,1.0,7.0,0.006179012718936216,0.98
+Protein,MNAR 3,7,30,empirical Bernstein,1.0,7.0,0.006179012718936216,0.98
+Protein,MNAR 3,7,100,Hoeffding,1.0,7.0,0.0,1.0
+Protein,MNAR 3,7,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Protein,MNAR 3,7,300,Hoeffding,1.0,5.99,0.0,1.0
+Protein,MNAR 3,7,300,empirical Bernstein,1.0,3.395,0.0,1.0
+Protein,MNAR 3,7,1000,Hoeffding,1.0,2.995,0.0,1.0
+Protein,MNAR 3,7,1000,empirical Bernstein,1.0,1.64,0.0,1.0
+Protein,MNAR 3,7,3000,Hoeffding,1.0,2.0,0.0,1.0
+Protein,MNAR 3,7,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Protein,MNAR 3,8,30,Hoeffding,1.0,7.0,0.00502450787940669,0.985
+Protein,MNAR 3,8,30,empirical Bernstein,1.0,7.0,0.00502450787940669,0.985
+Protein,MNAR 3,8,100,Hoeffding,1.0,7.0,0.0,1.0
+Protein,MNAR 3,8,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Protein,MNAR 3,8,300,Hoeffding,1.0,6.0,0.0,1.0
+Protein,MNAR 3,8,300,empirical Bernstein,1.0,3.47,0.0,1.0
+Protein,MNAR 3,8,1000,Hoeffding,1.0,3.0,0.0,1.0
+Protein,MNAR 3,8,1000,empirical Bernstein,1.0,1.75,0.0,1.0
+Protein,MNAR 3,8,3000,Hoeffding,1.0,2.0,0.0,1.0
+Protein,MNAR 3,8,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Protein,MNAR 3,9,30,Hoeffding,1.0,7.0,0.0036211303209839453,0.99
+Protein,MNAR 3,9,30,empirical Bernstein,1.0,7.0,0.0036211303209839453,0.99
+Protein,MNAR 3,9,100,Hoeffding,1.0,7.0,0.0,1.0
+Protein,MNAR 3,9,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Protein,MNAR 3,9,300,Hoeffding,1.0,6.0,0.0,1.0
+Protein,MNAR 3,9,300,empirical Bernstein,1.0,3.475,0.0,1.0
+Protein,MNAR 3,9,1000,Hoeffding,1.0,3.005,0.0,1.0
+Protein,MNAR 3,9,1000,empirical Bernstein,1.0,1.42,0.0,1.0
+Protein,MNAR 3,9,3000,Hoeffding,1.0,2.0,0.0,1.0
+Protein,MNAR 3,9,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Pulsar,MCAR,5,30,Hoeffding,1.0,7.0,0.014223921732055738,0.815
+Pulsar,MCAR,5,30,empirical Bernstein,1.0,7.0,0.014223921732055738,0.815
+Pulsar,MCAR,5,100,Hoeffding,1.0,7.0,0.007838927295333375,0.92
+Pulsar,MCAR,5,100,empirical Bernstein,1.0,7.0,0.007838927295333375,0.92
+Pulsar,MCAR,5,300,Hoeffding,1.0,6.995,0.003649107978885101,0.985
+Pulsar,MCAR,5,300,empirical Bernstein,1.0,6.0,0.003649107978885101,0.985
+Pulsar,MCAR,5,1000,Hoeffding,1.0,6.0,0.0013137436399181723,1.0
+Pulsar,MCAR,5,1000,empirical Bernstein,1.0,3.0,0.0013137436399181723,1.0
+Pulsar,MCAR,5,3000,Hoeffding,1.0,3.225,0.0003284359099795431,1.0
+Pulsar,MCAR,5,3000,empirical Bernstein,1.0,3.0,0.0003284359099795431,1.0
+Pulsar,MCAR,6,30,Hoeffding,1.0,7.0,0.008952473665823094,1.0
+Pulsar,MCAR,6,30,empirical Bernstein,1.0,7.0,0.008952473665823094,1.0
+Pulsar,MCAR,6,100,Hoeffding,1.0,7.0,0.006938507406707899,1.0
+Pulsar,MCAR,6,100,empirical Bernstein,1.0,7.0,0.006938507406707899,1.0
+Pulsar,MCAR,6,300,Hoeffding,1.0,6.99,0.0032238136175518728,1.0
+Pulsar,MCAR,6,300,empirical Bernstein,1.0,6.0,0.0032238136175518728,1.0
+Pulsar,MCAR,6,1000,Hoeffding,1.0,6.0,0.002041203872188062,1.0
+Pulsar,MCAR,6,1000,empirical Bernstein,1.0,3.0,0.002041203872188062,1.0
+Pulsar,MCAR,6,3000,Hoeffding,1.0,5.955,0.0009990481571636413,1.0
+Pulsar,MCAR,6,3000,empirical Bernstein,1.0,3.0,0.0009990481571636413,1.0
+Pulsar,MCAR,7,30,Hoeffding,1.0,7.0,0.010764327839468015,1.0
+Pulsar,MCAR,7,30,empirical Bernstein,1.0,7.0,0.010764327839468015,1.0
+Pulsar,MCAR,7,100,Hoeffding,1.0,7.0,0.007803295528145436,1.0
+Pulsar,MCAR,7,100,empirical Bernstein,1.0,7.0,0.007803295528145436,1.0
+Pulsar,MCAR,7,300,Hoeffding,1.0,7.0,0.0049221711364643905,1.0
+Pulsar,MCAR,7,300,empirical Bernstein,1.0,6.0,0.0049221711364643905,1.0
+Pulsar,MCAR,7,1000,Hoeffding,1.0,6.0,0.0017180202722929616,1.0
+Pulsar,MCAR,7,1000,empirical Bernstein,1.0,3.0,0.0017180202722929616,1.0
+Pulsar,MCAR,7,3000,Hoeffding,1.0,5.06,0.000799079196415331,1.0
+Pulsar,MCAR,7,3000,empirical Bernstein,1.0,3.0,0.000799079196415331,1.0
+Pulsar,MCAR,8,30,Hoeffding,1.0,7.0,0.009404885486337387,1.0
+Pulsar,MCAR,8,30,empirical Bernstein,1.0,7.0,0.009404885486337387,1.0
+Pulsar,MCAR,8,100,Hoeffding,1.0,7.0,0.00652653599269614,1.0
+Pulsar,MCAR,8,100,empirical Bernstein,1.0,7.0,0.00652653599269614,1.0
+Pulsar,MCAR,8,300,Hoeffding,1.0,6.94,0.005366429865160251,1.0
+Pulsar,MCAR,8,300,empirical Bernstein,1.0,6.0,0.005366429865160251,1.0
+Pulsar,MCAR,8,1000,Hoeffding,1.0,6.0,0.002330427005022637,1.0
+Pulsar,MCAR,8,1000,empirical Bernstein,1.0,3.0,0.002330427005022637,1.0
+Pulsar,MCAR,8,3000,Hoeffding,1.0,4.09,0.0006007258081096578,1.0
+Pulsar,MCAR,8,3000,empirical Bernstein,1.0,3.0,0.0006007258081096578,1.0
+Pulsar,MCAR,9,30,Hoeffding,1.0,7.0,0.0077550829051347865,0.995
+Pulsar,MCAR,9,30,empirical Bernstein,1.0,7.0,0.0077550829051347865,0.995
+Pulsar,MCAR,9,100,Hoeffding,1.0,7.0,0.005186793087465566,1.0
+Pulsar,MCAR,9,100,empirical Bernstein,1.0,7.0,0.005186793087465566,1.0
+Pulsar,MCAR,9,300,Hoeffding,1.0,6.905,0.003678022519446664,1.0
+Pulsar,MCAR,9,300,empirical Bernstein,1.0,6.0,0.003678022519446664,1.0
+Pulsar,MCAR,9,1000,Hoeffding,1.0,6.0,0.0029276604262557415,1.0
+Pulsar,MCAR,9,1000,empirical Bernstein,1.0,3.0,0.0029276604262557415,1.0
+Pulsar,MCAR,9,3000,Hoeffding,1.0,3.475,0.001205749089359618,1.0
+Pulsar,MCAR,9,3000,empirical Bernstein,1.0,3.0,0.001205749089359618,1.0
+Pulsar,MNAR 0.75,5,30,Hoeffding,1.0,7.0,0.002260009345231523,0.99
+Pulsar,MNAR 0.75,5,30,empirical Bernstein,1.0,7.0,0.002260009345231523,0.99
+Pulsar,MNAR 0.75,5,100,Hoeffding,1.0,7.0,0.0,1.0
+Pulsar,MNAR 0.75,5,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Pulsar,MNAR 0.75,5,300,Hoeffding,1.0,7.0,0.0,1.0
+Pulsar,MNAR 0.75,5,300,empirical Bernstein,1.0,3.26,0.0,1.0
+Pulsar,MNAR 0.75,5,1000,Hoeffding,1.0,3.0,0.0,1.0
+Pulsar,MNAR 0.75,5,1000,empirical Bernstein,1.0,3.0,0.0,1.0
+Pulsar,MNAR 0.75,5,3000,Hoeffding,1.0,3.0,0.0,1.0
+Pulsar,MNAR 0.75,5,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Pulsar,MNAR 0.75,6,30,Hoeffding,1.0,7.0,0.0044234409556319736,0.98
+Pulsar,MNAR 0.75,6,30,empirical Bernstein,1.0,7.0,0.0044234409556319736,0.98
+Pulsar,MNAR 0.75,6,100,Hoeffding,1.0,7.0,0.0,1.0
+Pulsar,MNAR 0.75,6,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Pulsar,MNAR 0.75,6,300,Hoeffding,1.0,6.875,0.0,1.0
+Pulsar,MNAR 0.75,6,300,empirical Bernstein,1.0,3.08,0.0,1.0
+Pulsar,MNAR 0.75,6,1000,Hoeffding,1.0,3.0,0.0,1.0
+Pulsar,MNAR 0.75,6,1000,empirical Bernstein,1.0,3.0,0.0,1.0
+Pulsar,MNAR 0.75,6,3000,Hoeffding,1.0,3.0,0.0,1.0
+Pulsar,MNAR 0.75,6,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Pulsar,MNAR 0.75,7,30,Hoeffding,1.0,7.0,0.00591240294782046,0.975
+Pulsar,MNAR 0.75,7,30,empirical Bernstein,1.0,7.0,0.00591240294782046,0.975
+Pulsar,MNAR 0.75,7,100,Hoeffding,1.0,7.0,0.0011577347307978269,0.995
+Pulsar,MNAR 0.75,7,100,empirical Bernstein,1.0,7.0,0.0011577347307978269,0.995
+Pulsar,MNAR 0.75,7,300,Hoeffding,1.0,6.89,0.0,1.0
+Pulsar,MNAR 0.75,7,300,empirical Bernstein,1.0,3.05,0.0,1.0
+Pulsar,MNAR 0.75,7,1000,Hoeffding,1.0,3.0,0.0,1.0
+Pulsar,MNAR 0.75,7,1000,empirical Bernstein,1.0,3.0,0.0,1.0
+Pulsar,MNAR 0.75,7,3000,Hoeffding,1.0,3.0,0.0,1.0
+Pulsar,MNAR 0.75,7,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Pulsar,MNAR 0.75,8,30,Hoeffding,1.0,7.0,0.00706784354690025,0.97
+Pulsar,MNAR 0.75,8,30,empirical Bernstein,1.0,7.0,0.00706784354690025,0.97
+Pulsar,MNAR 0.75,8,100,Hoeffding,1.0,7.0,0.0,1.0
+Pulsar,MNAR 0.75,8,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Pulsar,MNAR 0.75,8,300,Hoeffding,1.0,6.995,0.0,1.0
+Pulsar,MNAR 0.75,8,300,empirical Bernstein,1.0,3.195,0.0,1.0
+Pulsar,MNAR 0.75,8,1000,Hoeffding,1.0,3.0,0.0,1.0
+Pulsar,MNAR 0.75,8,1000,empirical Bernstein,1.0,3.0,0.0,1.0
+Pulsar,MNAR 0.75,8,3000,Hoeffding,1.0,3.0,0.0,1.0
+Pulsar,MNAR 0.75,8,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Pulsar,MNAR 0.75,9,30,Hoeffding,1.0,7.0,0.015947723437814677,0.885
+Pulsar,MNAR 0.75,9,30,empirical Bernstein,1.0,7.0,0.015947723437814677,0.885
+Pulsar,MNAR 0.75,9,100,Hoeffding,1.0,7.0,0.0012170867524402306,0.99
+Pulsar,MNAR 0.75,9,100,empirical Bernstein,1.0,7.0,0.0012170867524402306,0.99
+Pulsar,MNAR 0.75,9,300,Hoeffding,1.0,6.885,0.0,1.0
+Pulsar,MNAR 0.75,9,300,empirical Bernstein,1.0,3.07,0.0,1.0
+Pulsar,MNAR 0.75,9,1000,Hoeffding,1.0,3.0,0.0,1.0
+Pulsar,MNAR 0.75,9,1000,empirical Bernstein,1.0,3.0,0.0,1.0
+Pulsar,MNAR 0.75,9,3000,Hoeffding,1.0,3.0,0.0,1.0
+Pulsar,MNAR 0.75,9,3000,empirical Bernstein,1.0,1.79,0.0,1.0
+Pulsar,MNAR 1.5,5,30,Hoeffding,1.0,7.0,0.0,1.0
+Pulsar,MNAR 1.5,5,30,empirical Bernstein,1.0,7.0,0.0,1.0
+Pulsar,MNAR 1.5,5,100,Hoeffding,1.0,7.0,0.0,1.0
+Pulsar,MNAR 1.5,5,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Pulsar,MNAR 1.5,5,300,Hoeffding,1.0,4.02,0.0,1.0
+Pulsar,MNAR 1.5,5,300,empirical Bernstein,1.0,3.0,0.0,1.0
+Pulsar,MNAR 1.5,5,1000,Hoeffding,1.0,3.0,0.0,1.0
+Pulsar,MNAR 1.5,5,1000,empirical Bernstein,1.0,1.235,0.0,1.0
+Pulsar,MNAR 1.5,5,3000,Hoeffding,1.0,2.0,0.0,1.0
+Pulsar,MNAR 1.5,5,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Pulsar,MNAR 1.5,6,30,Hoeffding,1.0,7.0,0.0,1.0
+Pulsar,MNAR 1.5,6,30,empirical Bernstein,1.0,7.0,0.0,1.0
+Pulsar,MNAR 1.5,6,100,Hoeffding,1.0,6.99,0.0,1.0
+Pulsar,MNAR 1.5,6,100,empirical Bernstein,1.0,6.985,0.0,1.0
+Pulsar,MNAR 1.5,6,300,Hoeffding,1.0,3.645,0.0,1.0
+Pulsar,MNAR 1.5,6,300,empirical Bernstein,1.0,3.0,0.0,1.0
+Pulsar,MNAR 1.5,6,1000,Hoeffding,1.0,3.0,0.0,1.0
+Pulsar,MNAR 1.5,6,1000,empirical Bernstein,1.0,1.025,0.0,1.0
+Pulsar,MNAR 1.5,6,3000,Hoeffding,1.0,2.0,0.0,1.0
+Pulsar,MNAR 1.5,6,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Pulsar,MNAR 1.5,7,30,Hoeffding,1.0,7.0,0.0,1.0
+Pulsar,MNAR 1.5,7,30,empirical Bernstein,1.0,7.0,0.0,1.0
+Pulsar,MNAR 1.5,7,100,Hoeffding,1.0,7.0,0.0,1.0
+Pulsar,MNAR 1.5,7,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Pulsar,MNAR 1.5,7,300,Hoeffding,1.0,4.16,0.0,1.0
+Pulsar,MNAR 1.5,7,300,empirical Bernstein,1.0,3.0,0.0,1.0
+Pulsar,MNAR 1.5,7,1000,Hoeffding,1.0,3.0,0.0,1.0
+Pulsar,MNAR 1.5,7,1000,empirical Bernstein,1.0,1.935,0.0,1.0
+Pulsar,MNAR 1.5,7,3000,Hoeffding,1.0,3.0,0.0,1.0
+Pulsar,MNAR 1.5,7,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Pulsar,MNAR 1.5,8,30,Hoeffding,1.0,7.0,0.0,1.0
+Pulsar,MNAR 1.5,8,30,empirical Bernstein,1.0,7.0,0.0,1.0
+Pulsar,MNAR 1.5,8,100,Hoeffding,1.0,7.0,0.0,1.0
+Pulsar,MNAR 1.5,8,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Pulsar,MNAR 1.5,8,300,Hoeffding,1.0,3.015,0.0,1.0
+Pulsar,MNAR 1.5,8,300,empirical Bernstein,1.0,3.0,0.0,1.0
+Pulsar,MNAR 1.5,8,1000,Hoeffding,1.0,3.0,0.0,1.0
+Pulsar,MNAR 1.5,8,1000,empirical Bernstein,1.0,2.0,0.0,1.0
+Pulsar,MNAR 1.5,8,3000,Hoeffding,1.0,2.0,0.0,1.0
+Pulsar,MNAR 1.5,8,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Pulsar,MNAR 1.5,9,30,Hoeffding,1.0,7.0,0.0,1.0
+Pulsar,MNAR 1.5,9,30,empirical Bernstein,1.0,7.0,0.0,1.0
+Pulsar,MNAR 1.5,9,100,Hoeffding,1.0,7.0,0.0,1.0
+Pulsar,MNAR 1.5,9,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Pulsar,MNAR 1.5,9,300,Hoeffding,1.0,3.93,0.0,1.0
+Pulsar,MNAR 1.5,9,300,empirical Bernstein,1.0,3.0,0.0,1.0
+Pulsar,MNAR 1.5,9,1000,Hoeffding,1.0,3.0,0.0,1.0
+Pulsar,MNAR 1.5,9,1000,empirical Bernstein,1.0,1.955,0.0,1.0
+Pulsar,MNAR 1.5,9,3000,Hoeffding,1.0,2.01,0.0,1.0
+Pulsar,MNAR 1.5,9,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Pulsar,MNAR 3,5,30,Hoeffding,1.0,7.0,0.0,1.0
+Pulsar,MNAR 3,5,30,empirical Bernstein,1.0,7.0,0.0,1.0
+Pulsar,MNAR 3,5,100,Hoeffding,1.0,6.495,0.0,1.0
+Pulsar,MNAR 3,5,100,empirical Bernstein,1.0,6.53,0.0,1.0
+Pulsar,MNAR 3,5,300,Hoeffding,1.0,3.93,0.0,1.0
+Pulsar,MNAR 3,5,300,empirical Bernstein,1.0,3.0,0.0,1.0
+Pulsar,MNAR 3,5,1000,Hoeffding,1.0,3.0,0.0,1.0
+Pulsar,MNAR 3,5,1000,empirical Bernstein,1.0,1.41,0.0,1.0
+Pulsar,MNAR 3,5,3000,Hoeffding,1.0,2.0,0.0,1.0
+Pulsar,MNAR 3,5,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Pulsar,MNAR 3,6,30,Hoeffding,1.0,7.0,0.0007919223663237096,0.995
+Pulsar,MNAR 3,6,30,empirical Bernstein,1.0,7.0,0.0007919223663237096,0.995
+Pulsar,MNAR 3,6,100,Hoeffding,1.0,6.37,0.0,1.0
+Pulsar,MNAR 3,6,100,empirical Bernstein,1.0,6.405,0.0,1.0
+Pulsar,MNAR 3,6,300,Hoeffding,1.0,3.245,0.0,1.0
+Pulsar,MNAR 3,6,300,empirical Bernstein,1.0,3.0,0.0,1.0
+Pulsar,MNAR 3,6,1000,Hoeffding,1.0,3.0,0.0,1.0
+Pulsar,MNAR 3,6,1000,empirical Bernstein,1.0,1.875,0.0,1.0
+Pulsar,MNAR 3,6,3000,Hoeffding,1.0,2.0,0.0,1.0
+Pulsar,MNAR 3,6,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Pulsar,MNAR 3,7,30,Hoeffding,1.0,7.0,0.0029294998966623354,0.975
+Pulsar,MNAR 3,7,30,empirical Bernstein,1.0,7.0,0.0029294998966623354,0.975
+Pulsar,MNAR 3,7,100,Hoeffding,1.0,6.675,0.0,1.0
+Pulsar,MNAR 3,7,100,empirical Bernstein,1.0,6.695,0.0,1.0
+Pulsar,MNAR 3,7,300,Hoeffding,1.0,3.0,0.0,1.0
+Pulsar,MNAR 3,7,300,empirical Bernstein,1.0,3.0,0.0,1.0
+Pulsar,MNAR 3,7,1000,Hoeffding,1.0,3.0,0.0,1.0
+Pulsar,MNAR 3,7,1000,empirical Bernstein,1.0,2.0,0.0,1.0
+Pulsar,MNAR 3,7,3000,Hoeffding,1.0,2.0,0.0,1.0
+Pulsar,MNAR 3,7,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Pulsar,MNAR 3,8,30,Hoeffding,1.0,7.0,0.0008584723356398682,0.995
+Pulsar,MNAR 3,8,30,empirical Bernstein,1.0,7.0,0.0008584723356398682,0.995
+Pulsar,MNAR 3,8,100,Hoeffding,1.0,6.75,0.0,1.0
+Pulsar,MNAR 3,8,100,empirical Bernstein,1.0,6.775,0.0,1.0
+Pulsar,MNAR 3,8,300,Hoeffding,1.0,3.25,0.0,1.0
+Pulsar,MNAR 3,8,300,empirical Bernstein,1.0,3.0,0.0,1.0
+Pulsar,MNAR 3,8,1000,Hoeffding,1.0,3.0,0.0,1.0
+Pulsar,MNAR 3,8,1000,empirical Bernstein,1.0,1.435,0.0,1.0
+Pulsar,MNAR 3,8,3000,Hoeffding,1.0,2.0,0.0,1.0
+Pulsar,MNAR 3,8,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Pulsar,MNAR 3,9,30,Hoeffding,1.0,7.0,0.0,1.0
+Pulsar,MNAR 3,9,30,empirical Bernstein,1.0,7.0,0.0,1.0
+Pulsar,MNAR 3,9,100,Hoeffding,1.0,6.615,0.0,1.0
+Pulsar,MNAR 3,9,100,empirical Bernstein,1.0,6.615,0.0,1.0
+Pulsar,MNAR 3,9,300,Hoeffding,1.0,3.875,0.0,1.0
+Pulsar,MNAR 3,9,300,empirical Bernstein,1.0,3.0,0.0,1.0
+Pulsar,MNAR 3,9,1000,Hoeffding,1.0,3.0,0.0,1.0
+Pulsar,MNAR 3,9,1000,empirical Bernstein,1.0,1.0,0.0,1.0
+Pulsar,MNAR 3,9,3000,Hoeffding,1.0,2.0,0.0,1.0
+Pulsar,MNAR 3,9,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Telescope,MCAR,5,30,Hoeffding,1.0,7.0,0.008590962594254488,0.965
+Telescope,MCAR,5,30,empirical Bernstein,1.0,7.0,0.008590962594254488,0.965
+Telescope,MCAR,5,100,Hoeffding,1.0,7.0,0.002868618812941731,1.0
+Telescope,MCAR,5,100,empirical Bernstein,1.0,7.0,0.002868618812941731,1.0
+Telescope,MCAR,5,300,Hoeffding,1.0,7.0,0.0023431299216212964,1.0
+Telescope,MCAR,5,300,empirical Bernstein,1.0,6.4,0.0023431299216212964,1.0
+Telescope,MCAR,5,1000,Hoeffding,1.0,6.0,0.00234260553316498,1.0
+Telescope,MCAR,5,1000,empirical Bernstein,1.0,4.035,0.00234260553316498,1.0
+Telescope,MCAR,5,3000,Hoeffding,1.0,5.49,0.0016136170083565838,1.0
+Telescope,MCAR,5,3000,empirical Bernstein,1.0,3.0,0.0016136170083565838,1.0
+Telescope,MCAR,6,30,Hoeffding,1.0,7.0,0.009651936137689651,0.95
+Telescope,MCAR,6,30,empirical Bernstein,1.0,7.0,0.009651936137689651,0.95
+Telescope,MCAR,6,100,Hoeffding,1.0,7.0,0.0018089579710907455,0.995
+Telescope,MCAR,6,100,empirical Bernstein,1.0,7.0,0.0018089579710907455,0.995
+Telescope,MCAR,6,300,Hoeffding,1.0,7.0,0.000970050289424409,1.0
+Telescope,MCAR,6,300,empirical Bernstein,1.0,6.47,0.000970050289424409,1.0
+Telescope,MCAR,6,1000,Hoeffding,1.0,6.0,0.0008291644454547597,1.0
+Telescope,MCAR,6,1000,empirical Bernstein,1.0,4.08,0.0008291644454547597,1.0
+Telescope,MCAR,6,3000,Hoeffding,1.0,5.665,0.0005599389726850367,1.0
+Telescope,MCAR,6,3000,empirical Bernstein,1.0,3.0,0.0005599389726850367,1.0
+Telescope,MCAR,7,30,Hoeffding,1.0,7.0,0.0193391549240038,0.975
+Telescope,MCAR,7,30,empirical Bernstein,1.0,7.0,0.0193391549240038,0.975
+Telescope,MCAR,7,100,Hoeffding,1.0,7.0,0.008357485341116196,1.0
+Telescope,MCAR,7,100,empirical Bernstein,1.0,7.0,0.008357485341116196,1.0
+Telescope,MCAR,7,300,Hoeffding,1.0,7.0,0.0030461405323997724,1.0
+Telescope,MCAR,7,300,empirical Bernstein,1.0,6.505,0.0030461405323997724,1.0
+Telescope,MCAR,7,1000,Hoeffding,1.0,6.0,0.0006674104509810208,1.0
+Telescope,MCAR,7,1000,empirical Bernstein,1.0,3.88,0.0006674104509810208,1.0
+Telescope,MCAR,7,3000,Hoeffding,1.0,5.22,0.0,1.0
+Telescope,MCAR,7,3000,empirical Bernstein,1.0,3.0,0.0,1.0
+Telescope,MCAR,8,30,Hoeffding,1.0,7.0,0.01939188795014604,0.94
+Telescope,MCAR,8,30,empirical Bernstein,1.0,7.0,0.01939188795014604,0.94
+Telescope,MCAR,8,100,Hoeffding,1.0,7.0,0.007372436955399547,1.0
+Telescope,MCAR,8,100,empirical Bernstein,1.0,7.0,0.007372436955399547,1.0
+Telescope,MCAR,8,300,Hoeffding,1.0,7.0,0.00311159642003096,1.0
+Telescope,MCAR,8,300,empirical Bernstein,1.0,6.54,0.00311159642003096,1.0
+Telescope,MCAR,8,1000,Hoeffding,1.0,6.0,0.0013088441163235055,1.0
+Telescope,MCAR,8,1000,empirical Bernstein,1.0,4.085,0.0013088441163235055,1.0
+Telescope,MCAR,8,3000,Hoeffding,1.0,5.415,0.0009101682923624788,1.0
+Telescope,MCAR,8,3000,empirical Bernstein,1.0,3.0,0.0009101682923624788,1.0
+Telescope,MCAR,9,30,Hoeffding,1.0,7.0,0.013526603329400677,0.975
+Telescope,MCAR,9,30,empirical Bernstein,1.0,7.0,0.013526603329400677,0.975
+Telescope,MCAR,9,100,Hoeffding,1.0,7.0,0.008307126322465205,1.0
+Telescope,MCAR,9,100,empirical Bernstein,1.0,7.0,0.008307126322465205,1.0
+Telescope,MCAR,9,300,Hoeffding,1.0,7.0,0.004728060860454728,1.0
+Telescope,MCAR,9,300,empirical Bernstein,1.0,6.34,0.004728060860454728,1.0
+Telescope,MCAR,9,1000,Hoeffding,1.0,6.0,0.0012462148057614676,1.0
+Telescope,MCAR,9,1000,empirical Bernstein,1.0,3.985,0.0012462148057614676,1.0
+Telescope,MCAR,9,3000,Hoeffding,1.0,5.965,0.00016728694422245781,1.0
+Telescope,MCAR,9,3000,empirical Bernstein,1.0,3.0,0.00016728694422245781,1.0
+Telescope,MNAR 0.75,5,30,Hoeffding,1.0,7.0,0.018238706634883365,0.795
+Telescope,MNAR 0.75,5,30,empirical Bernstein,1.0,7.0,0.018238706634883365,0.795
+Telescope,MNAR 0.75,5,100,Hoeffding,1.0,7.0,0.002531482270332752,0.97
+Telescope,MNAR 0.75,5,100,empirical Bernstein,1.0,7.0,0.002531482270332752,0.97
+Telescope,MNAR 0.75,5,300,Hoeffding,1.0,7.0,0.00034958721523933867,0.995
+Telescope,MNAR 0.75,5,300,empirical Bernstein,1.0,6.98,0.00034958721523933867,0.995
+Telescope,MNAR 0.75,5,1000,Hoeffding,1.0,6.265,0.0,1.0
+Telescope,MNAR 0.75,5,1000,empirical Bernstein,1.0,2.995,0.0,1.0
+Telescope,MNAR 0.75,5,3000,Hoeffding,1.0,3.0,0.0,1.0
+Telescope,MNAR 0.75,5,3000,empirical Bernstein,1.0,1.46,0.0,1.0
+Telescope,MNAR 0.75,6,30,Hoeffding,1.0,7.0,0.017935281076472385,0.81
+Telescope,MNAR 0.75,6,30,empirical Bernstein,1.0,7.0,0.017935281076472385,0.81
+Telescope,MNAR 0.75,6,100,Hoeffding,1.0,7.0,0.001247015190891767,0.985
+Telescope,MNAR 0.75,6,100,empirical Bernstein,1.0,7.0,0.001247015190891767,0.985
+Telescope,MNAR 0.75,6,300,Hoeffding,1.0,7.0,0.0,1.0
+Telescope,MNAR 0.75,6,300,empirical Bernstein,1.0,6.925,0.0,1.0
+Telescope,MNAR 0.75,6,1000,Hoeffding,1.0,6.06,0.0,1.0
+Telescope,MNAR 0.75,6,1000,empirical Bernstein,1.0,3.0,0.0,1.0
+Telescope,MNAR 0.75,6,3000,Hoeffding,1.0,3.0,0.0,1.0
+Telescope,MNAR 0.75,6,3000,empirical Bernstein,1.0,1.225,0.0,1.0
+Telescope,MNAR 0.75,7,30,Hoeffding,1.0,7.0,0.0209502652951958,0.8
+Telescope,MNAR 0.75,7,30,empirical Bernstein,1.0,7.0,0.0209502652951958,0.8
+Telescope,MNAR 0.75,7,100,Hoeffding,1.0,7.0,0.0015474071920233467,0.985
+Telescope,MNAR 0.75,7,100,empirical Bernstein,1.0,7.0,0.0015474071920233467,0.985
+Telescope,MNAR 0.75,7,300,Hoeffding,1.0,7.0,0.0,1.0
+Telescope,MNAR 0.75,7,300,empirical Bernstein,1.0,6.985,0.0,1.0
+Telescope,MNAR 0.75,7,1000,Hoeffding,1.0,6.505,0.0,1.0
+Telescope,MNAR 0.75,7,1000,empirical Bernstein,1.0,3.0,0.0,1.0
+Telescope,MNAR 0.75,7,3000,Hoeffding,1.0,3.0,0.0,1.0
+Telescope,MNAR 0.75,7,3000,empirical Bernstein,1.0,1.01,0.0,1.0
+Telescope,MNAR 0.75,8,30,Hoeffding,1.0,7.0,0.019061324465628735,0.755
+Telescope,MNAR 0.75,8,30,empirical Bernstein,1.0,7.0,0.019061324465628735,0.755
+Telescope,MNAR 0.75,8,100,Hoeffding,1.0,7.0,0.005456885793495205,0.91
+Telescope,MNAR 0.75,8,100,empirical Bernstein,1.0,7.0,0.005456885793495205,0.91
+Telescope,MNAR 0.75,8,300,Hoeffding,1.0,7.0,0.0006063206437216895,0.99
+Telescope,MNAR 0.75,8,300,empirical Bernstein,1.0,6.985,0.0006063206437216895,0.99
+Telescope,MNAR 0.75,8,1000,Hoeffding,1.0,6.6,0.0,1.0
+Telescope,MNAR 0.75,8,1000,empirical Bernstein,1.0,3.0,0.0,1.0
+Telescope,MNAR 0.75,8,3000,Hoeffding,1.0,3.0,0.0,1.0
+Telescope,MNAR 0.75,8,3000,empirical Bernstein,1.0,1.985,0.0,1.0
+Telescope,MNAR 0.75,9,30,Hoeffding,1.0,7.0,0.018054855703688776,0.82
+Telescope,MNAR 0.75,9,30,empirical Bernstein,1.0,7.0,0.018054855703688776,0.82
+Telescope,MNAR 0.75,9,100,Hoeffding,1.0,7.0,0.0017405151173938193,0.98
+Telescope,MNAR 0.75,9,100,empirical Bernstein,1.0,7.0,0.0017405151173938193,0.98
+Telescope,MNAR 0.75,9,300,Hoeffding,1.0,7.0,0.0,1.0
+Telescope,MNAR 0.75,9,300,empirical Bernstein,1.0,6.96,0.0,1.0
+Telescope,MNAR 0.75,9,1000,Hoeffding,1.0,6.425,0.0,1.0
+Telescope,MNAR 0.75,9,1000,empirical Bernstein,1.0,3.0,0.0,1.0
+Telescope,MNAR 0.75,9,3000,Hoeffding,1.0,3.0,0.0,1.0
+Telescope,MNAR 0.75,9,3000,empirical Bernstein,1.0,1.03,0.0,1.0
+Telescope,MNAR 1.5,5,30,Hoeffding,1.0,7.0,0.0119291887580356,0.915
+Telescope,MNAR 1.5,5,30,empirical Bernstein,1.0,7.0,0.0119291887580356,0.915
+Telescope,MNAR 1.5,5,100,Hoeffding,1.0,7.0,0.0006155732577697492,0.995
+Telescope,MNAR 1.5,5,100,empirical Bernstein,1.0,7.0,0.0006155732577697492,0.995
+Telescope,MNAR 1.5,5,300,Hoeffding,1.0,6.995,0.0,1.0
+Telescope,MNAR 1.5,5,300,empirical Bernstein,1.0,4.23,0.0,1.0
+Telescope,MNAR 1.5,5,1000,Hoeffding,1.0,4.0,0.0,1.0
+Telescope,MNAR 1.5,5,1000,empirical Bernstein,1.0,2.0,0.0,1.0
+Telescope,MNAR 1.5,5,3000,Hoeffding,1.0,2.0,0.0,1.0
+Telescope,MNAR 1.5,5,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Telescope,MNAR 1.5,6,30,Hoeffding,1.0,7.0,0.014452851259653987,0.895
+Telescope,MNAR 1.5,6,30,empirical Bernstein,1.0,7.0,0.014452851259653987,0.895
+Telescope,MNAR 1.5,6,100,Hoeffding,1.0,7.0,0.0,1.0
+Telescope,MNAR 1.5,6,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Telescope,MNAR 1.5,6,300,Hoeffding,1.0,7.0,0.0,1.0
+Telescope,MNAR 1.5,6,300,empirical Bernstein,1.0,4.335,0.0,1.0
+Telescope,MNAR 1.5,6,1000,Hoeffding,1.0,4.0,0.0,1.0
+Telescope,MNAR 1.5,6,1000,empirical Bernstein,1.0,2.0,0.0,1.0
+Telescope,MNAR 1.5,6,3000,Hoeffding,1.0,2.0,0.0,1.0
+Telescope,MNAR 1.5,6,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Telescope,MNAR 1.5,7,30,Hoeffding,1.0,7.0,0.0038298639902634734,0.98
+Telescope,MNAR 1.5,7,30,empirical Bernstein,1.0,7.0,0.0038298639902634734,0.98
+Telescope,MNAR 1.5,7,100,Hoeffding,1.0,7.0,0.0,1.0
+Telescope,MNAR 1.5,7,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Telescope,MNAR 1.5,7,300,Hoeffding,1.0,6.98,0.0,1.0
+Telescope,MNAR 1.5,7,300,empirical Bernstein,1.0,4.165,0.0,1.0
+Telescope,MNAR 1.5,7,1000,Hoeffding,1.0,4.0,0.0,1.0
+Telescope,MNAR 1.5,7,1000,empirical Bernstein,1.0,1.925,0.0,1.0
+Telescope,MNAR 1.5,7,3000,Hoeffding,1.0,2.0,0.0,1.0
+Telescope,MNAR 1.5,7,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Telescope,MNAR 1.5,8,30,Hoeffding,1.0,7.0,0.007157999707154073,0.965
+Telescope,MNAR 1.5,8,30,empirical Bernstein,1.0,7.0,0.007157999707154073,0.965
+Telescope,MNAR 1.5,8,100,Hoeffding,1.0,7.0,0.0,1.0
+Telescope,MNAR 1.5,8,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Telescope,MNAR 1.5,8,300,Hoeffding,1.0,7.0,0.0,1.0
+Telescope,MNAR 1.5,8,300,empirical Bernstein,1.0,4.115,0.0,1.0
+Telescope,MNAR 1.5,8,1000,Hoeffding,1.0,3.955,0.0,1.0
+Telescope,MNAR 1.5,8,1000,empirical Bernstein,1.0,1.805,0.0,1.0
+Telescope,MNAR 1.5,8,3000,Hoeffding,1.0,2.0,0.0,1.0
+Telescope,MNAR 1.5,8,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Telescope,MNAR 1.5,9,30,Hoeffding,1.0,7.0,0.008423149488311694,0.96
+Telescope,MNAR 1.5,9,30,empirical Bernstein,1.0,7.0,0.008423149488311694,0.96
+Telescope,MNAR 1.5,9,100,Hoeffding,1.0,7.0,0.0,1.0
+Telescope,MNAR 1.5,9,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Telescope,MNAR 1.5,9,300,Hoeffding,1.0,7.0,0.0,1.0
+Telescope,MNAR 1.5,9,300,empirical Bernstein,1.0,4.075,0.0,1.0
+Telescope,MNAR 1.5,9,1000,Hoeffding,1.0,4.0,0.0,1.0
+Telescope,MNAR 1.5,9,1000,empirical Bernstein,1.0,1.885,0.0,1.0
+Telescope,MNAR 1.5,9,3000,Hoeffding,1.0,2.0,0.0,1.0
+Telescope,MNAR 1.5,9,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Telescope,MNAR 3,5,30,Hoeffding,1.0,7.0,0.004599394146613047,0.985
+Telescope,MNAR 3,5,30,empirical Bernstein,1.0,7.0,0.004599394146613047,0.985
+Telescope,MNAR 3,5,100,Hoeffding,1.0,7.0,0.0,1.0
+Telescope,MNAR 3,5,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Telescope,MNAR 3,5,300,Hoeffding,1.0,4.99,0.0,1.0
+Telescope,MNAR 3,5,300,empirical Bernstein,1.0,2.965,0.0,1.0
+Telescope,MNAR 3,5,1000,Hoeffding,1.0,2.0,0.0,1.0
+Telescope,MNAR 3,5,1000,empirical Bernstein,1.0,1.0,0.0,1.0
+Telescope,MNAR 3,5,3000,Hoeffding,1.0,2.0,0.0,1.0
+Telescope,MNAR 3,5,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Telescope,MNAR 3,6,30,Hoeffding,1.0,7.0,0.0,1.0
+Telescope,MNAR 3,6,30,empirical Bernstein,1.0,7.0,0.0,1.0
+Telescope,MNAR 3,6,100,Hoeffding,1.0,7.0,0.0,1.0
+Telescope,MNAR 3,6,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Telescope,MNAR 3,6,300,Hoeffding,1.0,5.08,0.0,1.0
+Telescope,MNAR 3,6,300,empirical Bernstein,1.0,3.07,0.0,1.0
+Telescope,MNAR 3,6,1000,Hoeffding,1.0,2.005,0.0,1.0
+Telescope,MNAR 3,6,1000,empirical Bernstein,1.0,1.0,0.0,1.0
+Telescope,MNAR 3,6,3000,Hoeffding,1.0,1.88,0.0,1.0
+Telescope,MNAR 3,6,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Telescope,MNAR 3,7,30,Hoeffding,1.0,7.0,0.0022994627758523858,0.99
+Telescope,MNAR 3,7,30,empirical Bernstein,1.0,7.0,0.0022994627758523858,0.99
+Telescope,MNAR 3,7,100,Hoeffding,1.0,7.0,0.0,1.0
+Telescope,MNAR 3,7,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Telescope,MNAR 3,7,300,Hoeffding,1.0,5.46,0.0,1.0
+Telescope,MNAR 3,7,300,empirical Bernstein,1.0,3.52,0.0,1.0
+Telescope,MNAR 3,7,1000,Hoeffding,1.0,2.045,0.0,1.0
+Telescope,MNAR 3,7,1000,empirical Bernstein,1.0,1.42,0.0,1.0
+Telescope,MNAR 3,7,3000,Hoeffding,1.0,2.0,0.0,1.0
+Telescope,MNAR 3,7,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Telescope,MNAR 3,8,30,Hoeffding,1.0,7.0,0.0,1.0
+Telescope,MNAR 3,8,30,empirical Bernstein,1.0,7.0,0.0,1.0
+Telescope,MNAR 3,8,100,Hoeffding,1.0,7.0,0.0,1.0
+Telescope,MNAR 3,8,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Telescope,MNAR 3,8,300,Hoeffding,1.0,4.965,0.0,1.0
+Telescope,MNAR 3,8,300,empirical Bernstein,1.0,3.53,0.0,1.0
+Telescope,MNAR 3,8,1000,Hoeffding,1.0,2.09,0.0,1.0
+Telescope,MNAR 3,8,1000,empirical Bernstein,1.0,1.0,0.0,1.0
+Telescope,MNAR 3,8,3000,Hoeffding,1.0,2.0,0.0,1.0
+Telescope,MNAR 3,8,3000,empirical Bernstein,1.0,1.0,0.0,1.0
+Telescope,MNAR 3,9,30,Hoeffding,1.0,7.0,0.0,1.0
+Telescope,MNAR 3,9,30,empirical Bernstein,1.0,7.0,0.0,1.0
+Telescope,MNAR 3,9,100,Hoeffding,1.0,7.0,0.0,1.0
+Telescope,MNAR 3,9,100,empirical Bernstein,1.0,7.0,0.0,1.0
+Telescope,MNAR 3,9,300,Hoeffding,1.0,4.795,0.0,1.0
+Telescope,MNAR 3,9,300,empirical Bernstein,1.0,3.005,0.0,1.0
+Telescope,MNAR 3,9,1000,Hoeffding,1.0,2.075,0.0,1.0
+Telescope,MNAR 3,9,1000,empirical Bernstein,1.0,1.0,0.0,1.0
+Telescope,MNAR 3,9,3000,Hoeffding,1.0,1.15,0.0,1.0
+Telescope,MNAR 3,9,3000,empirical Bernstein,1.0,1.0,0.0,1.0

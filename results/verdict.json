@@ -1,0 +1,14 @@
+{
+ "verdict": "S1 PASS, S2 PASS, S3 PASS",
+ "S1": true,
+ "S2": true,
+ "S3": true,
+ "spearman": 0.9694631571636918,
+ "ratio": 0.9047497077786045,
+ "coverage": {
+  "30": 1.0,
+  "100": 1.0,
+  "300": 1.0
+ },
+ "within_min": 1.0
+}
