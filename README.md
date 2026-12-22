@@ -9,7 +9,10 @@ Code and results for the paper *Masking picks the wrong imputer under self-maski
 | `notebooks/stage1_masked_check_colab.ipynb` | Stage 1: code check against published MIWAE/not-MIWAE results and first pass of the masked-check test (pre-registered rules R0–R3) |
 | `notebooks/stage2_masked_check_colab.ipynb` | Stage 2: masked check vs truth on six UCI datasets |
 | `notebooks/stage3_masked_check_colab.ipynb` | Stage 3 (main results): 7 candidate imputers, 120 runs, truth-free harm estimate and disagreement-weighted audit |
-| `notebooks/full_analysis_record.ipynb` | Full record of every analysis cell, including the theory checks, finite-sample bounds, figures and the Coat and KuaiRand real-data experiments |
+| `code/stage4.py` | Stage 4: 84 runs with other missing rates, mechanisms, slopes, datasets and up to 24 candidates (run `python -c "import stage4; stage4.main()"` in `code/`; create `code/runs` first). Its rules, fixed beforehand, are in `results/stage4_rules.md` |
+| `code/validate.py` | Checks of the MIWAE and not-MIWAE code against published RMSE and exact truth |
+| `notebooks/stage4_analysis.ipynb` | Significance tests, confidence intervals, stage 4 verdict and Figure 3 |
+| `notebooks/full_analysis_record.ipynb` | Record of the analysis cells up to stage 3, including the theory checks, finite-sample bounds, figures and the Coat and KuaiRand real-data experiments |
 | `results/` | Result tables behind every number in the paper |
 | `figures/` | Paper figures |
 
@@ -23,3 +26,7 @@ The stage notebooks run in Google Colab (a GPU speeds up stage 3). Each notebook
 ## Citation
 
 If you use this code, please cite the paper (citation details will be added on publication).
+
+## Known issue in stage 3
+
+The stage 3 notebook computes the disagreement bound over six of its seven candidates (not-MIWAE linear is left out). The loss spread exceeded that bound in 16 of 492,607 cells. Stage 4 uses all candidates.

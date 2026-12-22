@@ -1,0 +1,193 @@
+[
+ {
+  "kind": "oracle",
+  "seed": 1,
+  "crps exact": 0.4416362809605943,
+  "crps MIWAE": 0.768409667902668,
+  "crps not-MIWAE high": 0.45780382369180733,
+  "crps not-MIWAE linear": 0.5743634938489465,
+  "estimate not-MIWAE high": 0.2558945346703592,
+  "harm not-MIWAE high": 0.3106058442108606,
+  "rho not-MIWAE high": 0.017006551079027942,
+  "estimate not-MIWAE linear": 0.08382791673977755,
+  "harm not-MIWAE linear": 0.1940461740537215,
+  "rho not-MIWAE linear": 0.13032877160936635,
+  "dist MIWAE to exact": 0.31689938066153167
+ },
+ {
+  "kind": "oracle",
+  "seed": 0,
+  "crps exact": 0.4642533533806938,
+  "crps MIWAE": 0.8051111382462662,
+  "crps not-MIWAE high": 0.4832875997363704,
+  "crps not-MIWAE linear": 0.6133087526260543,
+  "estimate not-MIWAE high": 0.2853271791850232,
+  "harm not-MIWAE high": 0.3218235385098958,
+  "rho not-MIWAE high": 0.023950737710561686,
+  "estimate not-MIWAE linear": 0.0867506366904635,
+  "harm not-MIWAE linear": 0.1918023856202119,
+  "rho not-MIWAE linear": 0.14974670975275,
+  "dist MIWAE to exact": 0.3345890748739383
+ },
+ {
+  "kind": "oracle",
+  "seed": 2,
+  "crps exact": 0.45975813718599806,
+  "crps MIWAE": 0.7553906701089299,
+  "crps not-MIWAE high": 0.48271877494155874,
+  "crps not-MIWAE linear": 0.6420705511250235,
+  "estimate not-MIWAE high": 0.25339303482505243,
+  "harm not-MIWAE high": 0.27267189516737117,
+  "rho not-MIWAE high": 0.020922022866431866,
+  "estimate not-MIWAE linear": 0.06541096496051424,
+  "harm not-MIWAE linear": 0.11332011898390637,
+  "rho not-MIWAE linear": 0.18219752387391966,
+  "dist MIWAE to exact": 0.29958143998026737
+ },
+ {
+  "kind": "oracle",
+  "seed": 3,
+  "crps exact": 0.4527049408159894,
+  "crps MIWAE": 0.7025264601937624,
+  "crps not-MIWAE high": 0.46678364265019023,
+  "crps not-MIWAE linear": 0.5463102329857711,
+  "estimate not-MIWAE high": 0.22972083672402613,
+  "harm not-MIWAE high": 0.23574281754357218,
+  "rho not-MIWAE high": 0.022837434388338004,
+  "estimate not-MIWAE linear": 0.08800020702520095,
+  "harm not-MIWAE linear": 0.15621622720799133,
+  "rho not-MIWAE linear": 0.12135728613619635,
+  "dist MIWAE to exact": 0.3000830524084148
+ },
+ {
+  "kind": "oracle",
+  "seed": 4,
+  "crps exact": 0.4396249291159432,
+  "crps MIWAE": 0.7819988726934392,
+  "crps not-MIWAE high": 0.4570147201040372,
+  "crps not-MIWAE linear": 0.5855618520790368,
+  "estimate not-MIWAE high": 0.2851199013164564,
+  "harm not-MIWAE high": 0.32498415258940194,
+  "rho not-MIWAE high": 0.01702415551371583,
+  "estimate not-MIWAE linear": 0.09596835568488198,
+  "harm not-MIWAE linear": 0.19643702061440238,
+  "rho not-MIWAE linear": 0.13213978728156536,
+  "dist MIWAE to exact": 0.3214506082555502
+ },
+ {
+  "kind": "published",
+  "data": "Red wine",
+  "model": "MIWAE",
+  "rmse": 1.6299903112975407,
+  "published": 1.62,
+  "rows": 1599,
+  "sec": 263.55454444885254
+ },
+ {
+  "kind": "published",
+  "data": "Red wine",
+  "model": "not-MIWAE",
+  "rmse": 1.0614653146281303,
+  "published": 1.07,
+  "rows": 1599,
+  "sec": 303.1843092441559
+ },
+ {
+  "kind": "published",
+  "data": "Concrete",
+  "model": "MIWAE",
+  "rmse": 1.7522096523226198,
+  "published": 1.66,
+  "rows": 1030,
+  "sec": 287.3320858478546
+ },
+ {
+  "kind": "published",
+  "data": "Concrete",
+  "model": "not-MIWAE",
+  "rmse": 1.4674957238099167,
+  "published": 1.12,
+  "rows": 1030,
+  "sec": 320.57635045051575
+ },
+ {
+  "kind": "published",
+  "data": "Banknote",
+  "model": "MIWAE",
+  "rmse": 1.245962395827307,
+  "published": 1.19,
+  "rows": 1372,
+  "sec": 303.77947783470154
+ },
+ {
+  "kind": "published",
+  "data": "Banknote",
+  "model": "not-MIWAE",
+  "rmse": 1.1608563800022116,
+  "published": 0.74,
+  "rows": 1372,
+  "sec": 306.89005398750305
+ },
+ {
+  "kind": "published",
+  "data": "Breast cancer",
+  "model": "MIWAE",
+  "rmse": 1.1842559336669256,
+  "published": 1.2,
+  "rows": 569,
+  "sec": 344.0944473743439
+ },
+ {
+  "kind": "published",
+  "data": "Breast cancer",
+  "model": "not-MIWAE",
+  "rmse": 0.7368984737526763,
+  "published": 0.76,
+  "rows": 569,
+  "sec": 368.834513425827
+ },
+ {
+  "kind": "published",
+  "seed": 1,
+  "end_loss": 2.5346233826875686,
+  "data": "Banknote",
+  "model": "not-MIWAE",
+  "rmse": 0.9417322959443384,
+  "published": 0.74,
+  "rows": 1372,
+  "sec": 305.63538885116577
+ },
+ {
+  "kind": "published",
+  "seed": 1,
+  "end_loss": 2.996558694049716,
+  "data": "Concrete",
+  "model": "not-MIWAE",
+  "rmse": 1.655148072058082,
+  "published": 1.12,
+  "rows": 1030,
+  "sec": 313.5210611820221
+ },
+ {
+  "kind": "published",
+  "seed": 2,
+  "end_loss": 2.5224729884266854,
+  "data": "Banknote",
+  "model": "not-MIWAE",
+  "rmse": 1.1042793220547262,
+  "published": 0.74,
+  "rows": 1372,
+  "sec": 342.0037269592285
+ },
+ {
+  "kind": "published",
+  "seed": 2,
+  "end_loss": 1.0644989483691751,
+  "data": "Concrete",
+  "model": "not-MIWAE",
+  "rmse": 1.4689010980152455,
+  "published": 1.12,
+  "rows": 1030,
+  "sec": 349.153902053833
+ }
+]
