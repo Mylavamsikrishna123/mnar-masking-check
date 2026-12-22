@@ -19,3 +19,7 @@ The disagreement bound B now covers every pair of candidates (stage 3 code left 
 | T5 audit works everywhere | at k = 100, 7 candidates, the pick is within 5% of the best in at least 90% of audits, in each condition |
 
 "Low" is a stress test in which the truth-free estimate is expected to fail; it has no pass rule and its sign errors are reported.
+
+## Addendum, 22 Dec 2026, before any result of seeds 12 to 14
+Seeds 12, 13 and 14 were added after the results of seeds 10 and 11 were seen, to narrow the intervals. Code, conditions and rules T1 to T5 are unchanged.
+The verdict on seeds 10 and 11 stands as the pre-specified one. The rules are also applied to seeds 12 to 14 alone (a replication) and to all five seeds, and all three are reported.

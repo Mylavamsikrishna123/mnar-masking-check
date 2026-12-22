@@ -9,7 +9,9 @@ Code and results for the paper *Masking picks the wrong imputer under self-maski
 | `notebooks/stage1_masked_check_colab.ipynb` | Stage 1: code check against published MIWAE/not-MIWAE results and first pass of the masked-check test (pre-registered rules R0–R3) |
 | `notebooks/stage2_masked_check_colab.ipynb` | Stage 2: masked check vs truth on six UCI datasets |
 | `notebooks/stage3_masked_check_colab.ipynb` | Stage 3 (main results): 7 candidate imputers, 120 runs, truth-free harm estimate and disagreement-weighted audit |
-| `code/stage4.py` | Stage 4: 84 runs with other missing rates, mechanisms, slopes, datasets and up to 24 candidates (run `python -c "import stage4; stage4.main()"` in `code/`; create `code/runs` first). Its rules, fixed beforehand, are in `results/stage4_rules.md` |
+| `code/stage4.py` | Stage 4: runs with other missing rates, mechanisms, slopes, datasets and up to 24 candidates (run `python -c "import stage4; stage4.main()"` in `code/`; create `code/runs` first). Its rules, fixed beforehand, are in `results/stage4_rules.md` |
+| `code/more.py` | Three further seeds of every stage 4 setting (210 runs in all) |
+| `code/ablate.py`, `code/sens.py`, `code/run_authors_code.py` | Comparison with the not-MIWAE authors' public code: which set-up difference matters, and whether the paper's results depend on it |
 | `code/validate.py` | Checks of the MIWAE and not-MIWAE code against published RMSE and exact truth |
 | `notebooks/stage4_analysis.ipynb` | Significance tests, confidence intervals, stage 4 verdict and Figure 3 |
 | `notebooks/full_analysis_record.ipynb` | Record of the analysis cells up to stage 3, including the theory checks, finite-sample bounds, figures and the Coat and KuaiRand real-data experiments |
