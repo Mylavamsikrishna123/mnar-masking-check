@@ -15,6 +15,7 @@ Code and results for the paper *Masking picks the wrong imputer under self-maski
 | `code/validate.py` | Checks of the MIWAE and not-MIWAE code against published RMSE and exact truth |
 | `notebooks/stage4_analysis.ipynb` | Significance tests, confidence intervals, stage 4 verdict and Figure 3 |
 | `notebooks/stage5_analysis.ipynb` | Stage 5: categorical columns of six UCI tables, and NHANES heights and weights that respondents could not report but had measured. Its rules, fixed beforehand, are in `results/stage5_rules.md`; rules U2 and U3 failed |
+| `code/stage6.py`, `notebooks/stage6_analysis.ipynb` | Stage 6: nine imputers, including MIWAE and not-MIWAE, on six NHANES variables with real non-response (reads the XPT files from `../nhanes`). Rules in `results/stage6_rules.md`; V1 and V3 failed: the usual check was adequate on five of the six variables |
 | `notebooks/full_analysis_record.ipynb` | Record of the analysis cells up to stage 3, including the theory checks, finite-sample bounds, figures and the Coat and KuaiRand real-data experiments |
 | `results/` | Result tables behind every number in the paper |
 | `figures/` | Paper figures |
@@ -25,7 +26,7 @@ The stage notebooks run in Google Colab (a GPU speeds up stage 3). Each notebook
 
 - **Coat** (Schnabel et al., 2016): available from its authors for non-commercial research (CC BY-NC 4.0). Download it from the authors' page; it is not redistributed here.
 - **KuaiRand-Pure** (Gao et al., 2022): CC BY-SA 4.0, available from the KuaiRand project page.
-- **NHANES 1999-2018** (CDC/NCHS): public use files DEMO, BMX and WHQ, from https://wwwn.cdc.gov/nchs/nhanes/; not redistributed here.
+- **NHANES 1999-2018** (CDC/NCHS): public use files DEMO, BMX, WHQ, DIQ, GHB, TRIGLY and BPX, from https://wwwn.cdc.gov/nchs/nhanes/; not redistributed here.
 
 ## Citation
 
