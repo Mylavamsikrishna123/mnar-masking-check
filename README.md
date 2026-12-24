@@ -1,6 +1,6 @@
-# Masking picks the wrong imputer under self-masking missingness
+# When can re-masking be trusted to choose an imputer?
 
-Code and results for the paper *Masking picks the wrong imputer under self-masking missingness: a mirror identity, a truth-free harm estimate and audit-based selection* by M. Vamsi Krishna and S. Sri Harsha (submitted to *Neurocomputing*).
+Code and results for the manuscript *When can re-masking be trusted to choose an imputer? Theory, real non-response and a small audit* by M. Vamsi Krishna and S. Sri Harsha.
 
 ## What is here
 
@@ -16,6 +16,8 @@ Code and results for the paper *Masking picks the wrong imputer under self-maski
 | `notebooks/stage4_analysis.ipynb` | Significance tests, confidence intervals, stage 4 verdict and Figure 3 |
 | `notebooks/stage5_analysis.ipynb` | Stage 5: categorical columns of six UCI tables, and NHANES heights and weights that respondents could not report but had measured. Its rules, fixed beforehand, are in `results/stage5_rules.md`; rules U2 and U3 failed |
 | `code/stage6.py`, `notebooks/stage6_analysis.ipynb` | Stage 6: nine imputers, including MIWAE and not-MIWAE, on six NHANES variables with real non-response (reads the XPT files from `../nhanes`). Rules in `results/stage6_rules.md`; V1 and V3 failed: the usual check was adequate on five of the six variables |
+| `notebooks/stage7_ten_datasets_T4.ipynb` | Stage 7: the main test on the ten tables of Dinesh and Praveen Krishna (TCSST 8(4), 2026), 200 runs on a T4 GPU. All four rules passed. Rules, and what was seen before the full run, are in `results/stage7_rules.md`; raw runs in `results/stage7_raw_runs.zip` |
+| `notebooks/stage8_analysis.ipynb` | Recomputation of the stage 7 rules, and stage 8: a formula for when the usual check is safe. Rule Y2 passed; Y1 and Y3 failed (`results/stage8_rules.md`) |
 | `notebooks/full_analysis_record.ipynb` | Record of the analysis cells up to stage 3, including the theory checks, finite-sample bounds, figures and the Coat and KuaiRand real-data experiments |
 | `results/` | Result tables behind every number in the paper |
 | `figures/` | Paper figures |

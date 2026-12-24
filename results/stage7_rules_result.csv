@@ -1,0 +1,5 @@
+rule,result,passed,note
+X1,cost at least 5% on 8 of 10 tables,True,
+X2,mean cost under MCAR 1.2%,True,
+X3,"random 2.14%, weighted 1.76%, better on 9 of 10, p = 0.012",True,
+X4,within 5% in 96.7% of audits,True,
